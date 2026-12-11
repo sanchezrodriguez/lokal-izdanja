@@ -44,6 +44,10 @@ github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
 
 Preuzme se „Lokal turnir“: otvori fajl, instaliraj, upiši PIN. Server aplikacija nalazi sama.
 
+## Bez Autodartsa
+
+Lokal radi i za klasičan turnir: pri pravljenju turnira isključi „Lokal sam otvara lobi“. Žreb, grupe, kostur, pozivanje na table i prozivke na TV-u rade isto; rezultat posle meča organizator upiše na telefonu (tapne meč, upiše legove). Firefox dodatak tada nije potreban.
+
 ## Ažuriranje (samo)
 
 | Šta | Kako |
