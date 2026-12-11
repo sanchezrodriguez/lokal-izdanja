@@ -35,10 +35,9 @@ github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
 
 → Install → otvori **Lokal TV**. Server nalazi sama. Ova adresa važi za svaki lokal i uvek daje najnoviju verziju; ostalo ažurira sama.
 
-**4. Telefon organizatora (Android):** bez kucanja, skeniraj QR kod kamerom:
-- na **TV-u** (prikazuje ga dok nema turnira), ili
-- na stranici `/preuzimanje` na monitoru bilo kog mini PC-a, ili
-- ovaj ovde (najnovija aplikacija sa GitHub-a):
+**4. Telefon organizatora (bilo koji, i iPhone):** skeniraj QR kod kamerom na **TV-u** (prikazuje ga dok nema turnira) ili na stranici `/preuzimanje` na monitoru bilo kog mini PC-a. Otvara se „Lokal turnir“ u browseru, sa servera lokala (`http://<server>:8080/app/`): upiši PIN i vodi turnir. Ništa se ne instalira, a server uvek daje najnoviju verziju. Može se dodati na početni ekran.
+
+Ko više voli Android aplikaciju, i dalje je ima (najnovija sa GitHub-a):
 
 <img src="qr-phone-app.svg" width="220" alt="QR kod: aplikacija Lokal turnir">
 
