@@ -20,7 +20,7 @@ Sve radi u mreži lokala. Internet treba samo Autodartsu i za ažuriranje.
 **1. Server:** na Linux računaru (Ubuntu) koji će biti server, u terminalu:
 
 ```bash
-wget -qO- https://github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/instaliraj.sh | sudo bash
+wget -qO- https://github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/install.sh | sudo bash
 ```
 
 Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je server uvek na `http://lokal-server.local:8080`.
@@ -40,7 +40,7 @@ github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
 - na stranici `/preuzimanje` na monitoru bilo kog mini PC-a, ili
 - ovaj ovde (najnovija aplikacija sa GitHub-a):
 
-<img src="qr-lokal-apk.svg" width="220" alt="QR kod: aplikacija Lokal turnir">
+<img src="qr-phone-app.svg" width="220" alt="QR kod: aplikacija Lokal turnir">
 
 Preuzme se „Lokal turnir“: otvori fajl, instaliraj, upiši PIN. Server aplikacija nalazi sama.
 
@@ -52,7 +52,7 @@ Lokal radi i za klasičan turnir: pri pravljenju turnira isključi „Lokal sam 
 
 | Šta | Kako |
 |---|---|
-| Server | Svakog sata proveri ovo izdanje i instalira novije, **nikad dok je turnir u toku**. Isključuje se sa `AZURIRANJE=ne` u `/etc/lokal/lokal.env`. Odmah: `sudo systemctl start lokal-azuriranje`. |
+| Server | Svakog sata proveri ovo izdanje i instalira novije, **nikad dok je turnir u toku**. Isključuje se sa `AUTO_UPDATE=ne` u `/etc/lokal/lokal.env`. Odmah: `sudo systemctl start lokal-update`. |
 | TV i telefon | Kad server ima noviju aplikaciju, pojavi se „Nova verzija · Instaliraj“: jedan klik (Android prvi put traži dozvolu „instaliranje nepoznatih aplikacija“). |
 | Firefox dodatak | Firefox ga ažurira sam (`updates.json` u ovom repou). |
 
@@ -62,13 +62,14 @@ Podešavanja, turnir u toku, PIN i stalni igrači ostaju pri svakom ažuriranju.
 
 | Fajl | Šta je |
 |---|---|
-| `instaliraj.sh` | Instalira ili ažurira server jednom komandom |
+| `install.sh` | Instalira ili ažurira server jednom komandom |
 | `lokal-server.tar` | Server, sa aplikacijama koje nudi na `/preuzimanje` |
 | `lokal.apk` | Aplikacija za organizatora (Android telefon) |
 | `lokal-tv.apk` | TV prikaz (Android TV) |
 | `lokal-autodarts-most.xpi` | Firefox dodatak, potpisan od Mozille |
-| `verzija.txt` | Broj verzije, po kome se serveri ažuriraju |
+| `version.txt` | Broj verzije, po kome se serveri ažuriraju |
+| `instaliraj.sh`, `verzija.txt` | Isto, pod imenima koja traže serveri instalirani pre 1.0.7 |
 
 ## Novo izdanje (održavanje)
 
-Na Mac-u sa izvornim kodom: povećaj `lokal.version` u `gradle.properties`, pa `scripts/objavi.sh`. Izmenjen dodatak dobija novu verziju i potpisuje se na addons.mozilla.org pre objavljivanja. Aplikacije se potpisuju istim ključem kao ranije, inače Android ne prihvata ažuriranje.
+Na Mac-u sa izvornim kodom: povećaj `lokal.version` u `gradle.properties`, pa `scripts/publish.sh`. Izmenjen dodatak dobija novu verziju i potpisuje se na addons.mozilla.org pre objavljivanja. Aplikacije se potpisuju istim ključem kao ranije, inače Android ne prihvata ažuriranje.
