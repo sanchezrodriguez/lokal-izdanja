@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
 	<!-- The app's dartboard in the Lokal palette -->
-	<rect width="108" height="108" fill="#0c0a3e"/>
-	<circle cx="54" cy="54" r="38" fill="#f9564f"/>
-	<circle cx="54" cy="54" r="32" fill="#f3c677"/>
-	<circle cx="54" cy="54" r="22" fill="#7b1e7a"/>
-	<circle cx="54" cy="54" r="16" fill="#0c0a3e"/>
-	<circle cx="54" cy="54" r="8" fill="#b33f62"/>
-	<circle cx="54" cy="54" r="4" fill="#f9564f"/>
+	<rect width="108" height="108" fill="#001021"/>
+	<circle cx="54" cy="54" r="38" fill="#68edc6"/>
+	<circle cx="54" cy="54" r="32" fill="#388697"/>
+	<circle cx="54" cy="54" r="22" fill="#dffdff"/>
+	<circle cx="54" cy="54" r="16" fill="#001021"/>
+	<circle cx="54" cy="54" r="8" fill="#73683b"/>
+	<circle cx="54" cy="54" r="4" fill="#68edc6"/>
 </svg>
