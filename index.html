@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="sr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<title>Lokal turnir</title>
+	<meta name="description" content="Pikado turnir: grupe, kostur i rezultati, na ovom uređaju, i bez interneta.">
+	<meta name="theme-color" content="#0c0a3e">
+	<link rel="manifest" href="manifest.webmanifest">
+	<link rel="icon" href="icon.svg" type="image/svg+xml">
+	<link rel="apple-touch-icon" href="icon-192.png">
+	<style>
+		html, body { margin: 0; height: 100%; background: #0c0a3e; overflow: hidden; }
+		#loading { position: fixed; inset: 0; display: grid; place-items: center; color: #fbf4ea; font: 600 18px system-ui, sans-serif; }
+	</style>
+</head>
+<body>
+	<div id="loading">Učitavam Lokal…</div>
+	<script src="lokal.js"></script>
+	<script>
+		// Works offline once opened: the service worker keeps every file.
+		if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+	</script>
+</body>
+</html>

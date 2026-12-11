@@ -1,0 +1,16 @@
+{
+	"name": "Lokal turnir",
+	"short_name": "Lokal",
+	"description": "Pikado turnir: grupe, kostur i rezultati, na ovom uređaju, i bez interneta.",
+	"lang": "sr",
+	"start_url": ".",
+	"scope": ".",
+	"display": "standalone",
+	"background_color": "#0c0a3e",
+	"theme_color": "#0c0a3e",
+	"icons": [
+		{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" },
+		{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+		{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+	]
+}
