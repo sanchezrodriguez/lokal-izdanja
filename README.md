@@ -44,6 +44,10 @@ github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
 
 Preuzme se „Lokal turnir“: otvori fajl, instaliraj, upiši PIN. Server aplikacija nalazi sama.
 
+## Na webu, bez ičega
+
+**https://sanchezrodriguez.github.io/lokal-izdanja/**: ista aplikacija za organizatora u browseru, na telefonu (i iPhone-u), tabletu ili računaru. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta, a može se dodati na početni ekran ("Dodaj na početni ekran" / "Instaliraj").
+
 ## Bez Autodartsa
 
 Lokal radi i za klasičan turnir: pri pravljenju turnira isključi „Lokal sam otvara lobi“. Žreb, grupe, kostur, pozivanje na table i prozivke na TV-u rade isto; rezultat posle meča organizator upiše na telefonu (tapne meč, upiše legove). Firefox dodatak tada nije potreban.
