@@ -1,2 +1,55 @@
-# lokal-izdanja
-Lokal: pikado turniri na Autodarts tablama. Izdanja za instaliranje u lokalu.
+# 🎯 Lokal: izdanja
+
+Turniri u pikado lokalu sa Autodarts tablama: organizator napravi turnir na telefonu, mečevi sami idu na table, a TV pokazuje sve uživo i proziva igrače.
+
+Ovde su samo gotovi fajlovi za instaliranje. Izvorni kod nije javan.
+
+## Kako radi
+
+```
+Telefon organizatora ──► Lokal server (Linux računar u lokalu) ◄── Firefox dodatak na mini PC-u kod svake table
+                               │                                       (Autodarts: lobi, poeni, rezultat)
+                               ▼
+                         TV u lokalu (table uživo, grupe, kostur, prozivke)
+```
+
+Sve radi u mreži lokala. Internet treba samo Autodartsu i za ažuriranje.
+
+## Nov lokal
+
+**1. Server:** na Linux računaru (Ubuntu) koji će biti server, u terminalu:
+
+```bash
+wget -qO- https://github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/instaliraj.sh | sudo bash
+```
+
+Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je server uvek na `http://lokal-server.local:8080`.
+
+**2. Mini PC kod svake table:** Firefox → `http://lokal-server.local:8080/preuzimanje` → `lokal-autodarts-most.xpi` → osveži stranicu (F5) → klikni „Ovaj računar je Tabla N“. Na samom serveru umesto `lokal-server.local` može `localhost`.
+
+**3. TV (Android TV):** aplikacija *Downloader* → `http://lokal-server.local:8080/preuzimanje/lokal-tv.apk` → otvori **Lokal TV**. Server nalazi sam.
+
+**4. Telefon organizatora (Android):** ista stranica → `lokal.apk` → adresa servera i PIN.
+
+## Ažuriranje (samo)
+
+| Šta | Kako |
+|---|---|
+| Server | Svakog sata proveri ovo izdanje i instalira novije, **nikad dok je turnir u toku**. Isključuje se sa `AZURIRANJE=ne` u `/etc/lokal/lokal.env`. Odmah: `sudo systemctl start lokal-azuriranje`. |
+| TV i telefon | Kad server ima noviju aplikaciju, pojavi se „Nova verzija · Instaliraj“: jedan klik. |
+| Firefox dodatak | Firefox ga ažurira sam (`updates.json` u ovom repou). |
+
+Podešavanja, turnir u toku, PIN i stalni igrači ostaju pri svakom ažuriranju.
+
+## Fajlovi u izdanju
+
+| Fajl | Šta je |
+|---|---|
+| `instaliraj.sh` | Instalira ili ažurira server jednom komandom |
+| `lokal-server.tar` | Server, aplikacija za organizatora (`lokal.apk`) i TV (`lokal-tv.apk`) |
+| `lokal-autodarts-most.xpi` | Firefox dodatak, potpisan od Mozille |
+| `verzija.txt` | Broj verzije, po kome se serveri ažuriraju |
+
+## Novo izdanje (održavanje)
+
+Na Mac-u sa izvornim kodom: povećaj `lokal.version` u `gradle.properties`, pa `scripts/objavi.sh`. Izmenjen dodatak dobija novu verziju i potpisuje se na addons.mozilla.org pre objavljivanja. Aplikacije se potpisuju istim ključem kao ranije, inače Android ne prihvata ažuriranje.
