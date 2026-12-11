@@ -35,8 +35,6 @@ github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
 
 → Install → otvori **Lokal TV**. Server nalazi sama. Ova adresa važi za svaki lokal i uvek daje najnoviju verziju; ostalo ažurira sama.
 
-Da se TV posle paljenja ili buđenja otvara pravo u Lokal TV: pritisni **Home** na daljinskom → izaberi **Lokal TV** → **Uvek**. Taster **Nazad** u Lokal TV vodi na običan Android TV meni (Play prodavnica, podešavanja), a **Home** vraća u Lokal TV.
-
 **4. Telefon organizatora (Android):** bez kucanja, skeniraj QR kod kamerom:
 - na **TV-u** (prikazuje ga dok nema turnira), ili
 - na stranici `/preuzimanje` na monitoru bilo kog mini PC-a, ili
