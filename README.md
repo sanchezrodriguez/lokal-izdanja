@@ -27,16 +27,29 @@ Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je se
 
 **2. Mini PC kod svake table:** Firefox → `http://lokal-server.local:8080/preuzimanje` → `lokal-autodarts-most.xpi` → osveži stranicu (F5) → klikni „Ovaj računar je Tabla N“. Na samom serveru umesto `lokal-server.local` može `localhost`.
 
-**3. TV (Android TV):** aplikacija *Downloader* → `http://lokal-server.local:8080/preuzimanje/lokal-tv.apk` → otvori **Lokal TV**. Server nalazi sam.
+**3. TV (Android TV):** aplikacija *Downloader* (Play prodavnica) → upiši:
 
-**4. Telefon organizatora (Android):** ista stranica → `lokal.apk` → adresa servera i PIN.
+```
+github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
+```
+
+→ Install → otvori **Lokal TV**. Server nalazi sama. Ova adresa važi za svaki lokal i uvek daje najnoviju verziju; ostalo ažurira sama.
+
+**4. Telefon organizatora (Android):** bez kucanja, skeniraj QR kod kamerom:
+- na **TV-u** (prikazuje ga dok nema turnira), ili
+- na stranici `/preuzimanje` na monitoru bilo kog mini PC-a, ili
+- ovaj ovde (najnovija aplikacija sa GitHub-a):
+
+<img src="qr-lokal-apk.svg" width="220" alt="QR kod: aplikacija Lokal turnir">
+
+Preuzme se „Lokal turnir“: otvori fajl, instaliraj, upiši PIN. Server aplikacija nalazi sama.
 
 ## Ažuriranje (samo)
 
 | Šta | Kako |
 |---|---|
 | Server | Svakog sata proveri ovo izdanje i instalira novije, **nikad dok je turnir u toku**. Isključuje se sa `AZURIRANJE=ne` u `/etc/lokal/lokal.env`. Odmah: `sudo systemctl start lokal-azuriranje`. |
-| TV i telefon | Kad server ima noviju aplikaciju, pojavi se „Nova verzija · Instaliraj“: jedan klik. |
+| TV i telefon | Kad server ima noviju aplikaciju, pojavi se „Nova verzija · Instaliraj“: jedan klik (Android prvi put traži dozvolu „instaliranje nepoznatih aplikacija“). |
 | Firefox dodatak | Firefox ga ažurira sam (`updates.json` u ovom repou). |
 
 Podešavanja, turnir u toku, PIN i stalni igrači ostaju pri svakom ažuriranju.
@@ -46,7 +59,9 @@ Podešavanja, turnir u toku, PIN i stalni igrači ostaju pri svakom ažuriranju.
 | Fajl | Šta je |
 |---|---|
 | `instaliraj.sh` | Instalira ili ažurira server jednom komandom |
-| `lokal-server.tar` | Server, aplikacija za organizatora (`lokal.apk`) i TV (`lokal-tv.apk`) |
+| `lokal-server.tar` | Server, sa aplikacijama koje nudi na `/preuzimanje` |
+| `lokal.apk` | Aplikacija za organizatora (Android telefon) |
+| `lokal-tv.apk` | TV prikaz (Android TV) |
 | `lokal-autodarts-most.xpi` | Firefox dodatak, potpisan od Mozille |
 | `verzija.txt` | Broj verzije, po kome se serveri ažuriraju |
 
