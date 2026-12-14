@@ -268,11 +268,13 @@ Sve se ažurira samo, a podešavanja, PIN, stalni igrači i turnir u toku ostaju
 
 | Šta | Kako |
 |---|---|
-| **Server** | svakog sata proveri da li postoji nova verzija i instalira je, **nikad dok je turnir u toku** |
+| **Server** | svakog sata proveri da li postoji nova verzija i instalira je, **nikad dok je turnir u toku**. Novi lokali (`UPDATE_CHANNEL=stable` u podešavanjima) dobijaju samo verzije koje su već proverene u praksi. |
 | **Aplikacija organizatora (web)** | dolazi sa servera, pa je uvek nova; posle ažuriranja servera samo je ponovo otvori |
 | **Web bez servera** | nova verzija se učita pri sledećem otvaranju sa internetom |
 | **TV** | pojavi se „Nova verzija · Instaliraj“: jedan klik (TV prvi put traži dozvolu „instaliranje nepoznatih aplikacija“) |
 | **Firefox dodatak** | Firefox ga ažurira sam |
+
+**Sat servera:** server svakog sata proveri svoj sat. Ako kasni ili žuri više od minuta, Autodarts mečevi se ne bi računali, pa stranica `lokal-server.local` to crveno napiše. Popravka, na serveru: `sudo timedatectl set-ntp true`.
 
 Ažuriranje servera odmah (kad turnir nije u toku):
 ```bash
