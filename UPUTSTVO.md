@@ -156,8 +156,6 @@ Aplikacija za organizatora je u browseru, sa servera lokala. Ništa se ne instal
 - **Odjava** (gore desno) briše PIN sa ovog uređaja. Turnir na serveru ostaje.
 - Na širokom ekranu (tablet položen, laptop) turnir je u dve kolone: levo table i red, desno grupe i kostur.
 
-### Android aplikacija (opciono)
-I dalje postoji (`lokal.apk` na `/preuzimanje`) i sama nalazi server. Isto radi kao web, pa nije potrebna.
 
 ---
 
@@ -239,7 +237,8 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
 
 ### Prvi put
 1. Otvori **https://sanchezrodriguez.github.io/lokal-izdanja/** (sa internetom).
-2. Upiši **pristupni kod** koji si dobio (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**. Kod se traži samo prvi put na tom uređaju i u tom browseru.
+2. Upiši **pristupni kod** koji si dobio (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**. Kod se traži samo prvi put.
+   **Jedan kod važi na jednom uređaju:** pri prvom unosu se veže za taj uređaj (i taj browser). Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
 3. **Broj tabli** (1–12) → **Počni**.
 4. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**.
 
@@ -251,9 +250,8 @@ Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš
 - **Brisanje podataka browsera** (istorija, „kolačići i podaci sajtova“) briše i turnir. Ne radi to usred turnira.
 - Zatvaranje stranice ili telefona ne smeta: turnir je tu kad se ponovo otvori.
 - **Odjava** vraća na prvi ekran (broj tabli); turnir ostaje sačuvan.
+- Novi laptop ili telefon, drugi browser, ili obrisani podaci browsera: traži da ti se kod oslobodi, pa ga upiši na novom uređaju.
 - Ako dobiješ poruku da kod više ne važi, traži nov pristupni kod.
-
-Isto može i u Android aplikaciji: na prvom ekranu **Samo ovaj uređaj** → broj tabli → **Počni bez servera**.
 
 ---
 
@@ -266,7 +264,7 @@ Sve se ažurira samo, a podešavanja, PIN, stalni igrači i turnir u toku ostaju
 | **Server** | svakog sata proveri da li postoji nova verzija i instalira je, **nikad dok je turnir u toku** |
 | **Aplikacija organizatora (web)** | dolazi sa servera, pa je uvek nova; posle ažuriranja servera samo je ponovo otvori |
 | **Web bez servera** | nova verzija se učita pri sledećem otvaranju sa internetom |
-| **TV i Android aplikacija** | pojavi se „Nova verzija · Instaliraj“: jedan klik (Android prvi put traži dozvolu „instaliranje nepoznatih aplikacija“) |
+| **TV** | pojavi se „Nova verzija · Instaliraj“: jedan klik (TV prvi put traži dozvolu „instaliranje nepoznatih aplikacija“) |
 | **Firefox dodatak** | Firefox ga ažurira sam |
 
 Ažuriranje servera odmah (kad turnir nije u toku):
@@ -324,7 +322,10 @@ sudo systemctl start lokal-update
 - Pre **Pokreni turnir**: **← Izmeni**, promeni (npr. isključi nasumičan žreb da redosled sa spiska bude redosled nosilaca) i ponovo **Napravi turnir**.
 
 **Web bez servera traži kod iznova ili turnir nestao**
-- Obrisani su podaci browsera, ili je otvoren drugi browser. Upiši kod ponovo; turnir iz drugog browsera se ne prenosi.
+- Obrisani su podaci browsera, ili je otvoren drugi browser. Kod se tada vidi kao „na drugom uređaju“: traži da ti se oslobodi, pa ga upiši ponovo. Turnir iz drugog browsera se ne prenosi.
+
+**„Za prvu prijavu treba internet“**
+- Kod se prvi put proverava preko interneta. Posle toga web radi i bez njega.
 
 **Potpuno brisanje turnira na serveru:**
 ```bash
