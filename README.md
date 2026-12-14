@@ -2,9 +2,9 @@
 
 Turniri u pikado lokalu sa Autodarts tablama: organizator napravi turnir na telefonu, tabletu ili laptopu, mečevi sami idu na table, a TV pokazuje sve uživo i proziva igrače.
 
-**Sve na jednom mestu: https://sanchezrodriguez.github.io/lokal-izdanja/** (turnir, NS Dart Liga, uživo, instalacija lokala, TV aplikacija)
+**Sve na jednom mestu: https://sanchezrodriguez.github.io/lokal-izdanja/**: izaberi samo web, server i TV, ili server, TV i Autodarts
 
-**Kratke adrese** (za TV i kucanje): `l.lokal-turnir.workers.dev/tv` (TV aplikacija), `/t` (turnir), `/l` (liga), `/u` (liga uživo), `/i` (instalacija). U lokalu: `lokal-server.local/tv`, `lokal-server.local/app`.
+**Kratke adrese** (za TV i kucanje): `l.lokal-turnir.workers.dev/tv` (TV aplikacija), `/t` (turnir), `/i` (instalacija). U lokalu: `lokal-server.local/tv`, `lokal-server.local/app`.
 
 **Šta je Lokal i šta dobijate: [O-LOKALU.md](O-LOKALU.md)**
 
