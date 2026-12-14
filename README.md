@@ -2,6 +2,8 @@
 
 Turniri u pikado lokalu sa Autodarts tablama: organizator napravi turnir na telefonu, tabletu ili laptopu, mečevi sami idu na table, a TV pokazuje sve uživo i proziva igrače.
 
+**Šta je Lokal i šta dobijate: [O-LOKALU.md](O-LOKALU.md)**
+
 **Detaljno uputstvo, korak po korak za svaki deo i svaki način rada: [UPUTSTVO.md](UPUTSTVO.md)**
 
 Ovde su samo gotovi fajlovi za instaliranje. Izvorni kod nije javan.
