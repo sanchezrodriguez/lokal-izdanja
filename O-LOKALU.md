@@ -4,7 +4,7 @@
 
 Nema papira, nema vikanja „ko je sledeći“ i nema prepisivanja rezultata.
 
-Postavljanje i korišćenje, korak po korak: [UPUTSTVO.md](UPUTSTVO.md).
+Sve na jednom mestu: **https://sanchezrodriguez.github.io/lokal-izdanja/** · instalacija u lokalu: **https://sanchezrodriguez.github.io/lokal-izdanja/instalacija/** · postavljanje i korišćenje, korak po korak: [UPUTSTVO.md](UPUTSTVO.md).
 
 ---
 
@@ -43,6 +43,8 @@ Postavljanje i korišćenje, korak po korak: [UPUTSTVO.md](UPUTSTVO.md).
 | **Pun lokal** | mali Linux računar kao server, Autodarts table sa računarom kod svake, Android TV | stižu sami |
 | **Lokal bez Autodartsa** | server i Android TV | organizator ih upisuje dodirom |
 | **Samo telefon** | ništa: sajt sa pristupnim kodom, radi i bez interneta | organizator ih upisuje |
+
+Prijava na sajt je jednom po uređaju: link koji ste dobili (bez kucanja), pristupni kod, ili zahtev za pristup koji se odobri jednim dodirom.
 
 „Samo telefon“ je za turnir bilo gde: u gostima, kod kuće, na događaju. Ceo turnir je na jednom uređaju, bez servera i TV-a, a raspored i pozivi na table rade isto.
 
