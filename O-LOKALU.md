@@ -4,7 +4,7 @@
 
 Nema papira, nema vikanja „ko je sledeći“ i nema prepisivanja rezultata.
 
-Sve na jednom mestu: **https://sanchezrodriguez.github.io/lokal-izdanja/** · instalacija u lokalu: **https://sanchezrodriguez.github.io/lokal-izdanja/instalacija/** · postavljanje i korišćenje, korak po korak: [UPUTSTVO.md](UPUTSTVO.md).
+Sve na jednom mestu: **https://sanchezrodriguez.github.io/lokal-izdanja/** · instalacija u lokalu: **l.lokal-turnir.workers.dev/i** · TV aplikacija: **l.lokal-turnir.workers.dev/tv** · postavljanje i korišćenje, korak po korak: [UPUTSTVO.md](UPUTSTVO.md).
 
 ---
 
