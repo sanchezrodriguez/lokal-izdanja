@@ -140,7 +140,7 @@ Aplikacija za organizatora je u browseru, sa servera lokala. Ništa se ne instal
 
 ### Telefon ili tablet
 1. Poveži se na Wi-Fi lokala.
-2. Kamerom skeniraj **QR kod sa TV-a** (vidi se dok nema turnira) ili sa stranice `/preuzimanje` na monitoru bilo kog mini PC-a.
+2. Kamerom skeniraj **QR kod sa TV-a** (vidi se dok nema turnira; otvara izbor, pa **Turnir**) ili sa stranice `/preuzimanje` na monitoru bilo kog mini PC-a.
 3. Otvara se **Lokal turnir**. Adresa servera je već upisana: upiši **PIN** → **Uđi**.
 4. Preporuka: dodaj na početni ekran, pa se sledeći put otvara kao aplikacija.
    - **Android (Chrome):** meni ⋮ → *Dodaj na početni ekran* / *Instaliraj aplikaciju*.
