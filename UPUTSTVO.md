@@ -44,7 +44,7 @@ Sve ide preko Wi-Fi-ja / mreže lokala. Internet treba samo Autodartsu (mini PC-
 |---|---|---|---|
 | **A. Pun lokal** | server, dodatak na mini PC-jevima, TV (preporučeno) | stižu sami iz Autodartsa | QR kod sa TV-a ili `http://lokal-server.local:8080/app/` |
 | **B. Lokal bez Autodartsa** | server, TV (preporučeno) | organizator upisuje | isto kao A |
-| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `https://sanchezrodriguez.github.io/lokal-izdanja/` (traži pristupni kod) |
+| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `https://sanchezrodriguez.github.io/lokal-izdanja/` → **Turnir** (prvi put: link sa kodom, kod ili zahtev za pristup) |
 
 A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira („Lokal sam otvara lobi“). C je za turnir bilo gde (drugi lokal, kuća, turnir u gostima): ceo turnir je na jednom telefonu, tabletu ili laptopu, bez TV-a.
 
@@ -236,11 +236,14 @@ Firefox dodatak tada nije potreban.
 Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodartsa i interneta. Rezultate upisuješ ti.
 
 ### Prvi put
-1. Otvori **https://sanchezrodriguez.github.io/lokal-izdanja/** (sa internetom).
-2. Upiši **pristupni kod** koji si dobio (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**. Kod se traži samo prvi put.
-   **Jedan kod važi na jednom uređaju:** pri prvom unosu se veže za taj uređaj (i taj browser). Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
-3. **Broj tabli** (1–12) → **Počni**.
-4. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**.
+1. Prijava, samo prvi put i sa internetom, na jedan od tri načina:
+   - **Link koji si dobio** (sa kodom u sebi): otvori ga na tom uređaju i ulaziš bez kucanja.
+   - **Pristupni kod**: otvori **https://sanchezrodriguez.github.io/lokal-izdanja/** → **Turnir**, upiši kod (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**.
+   - **Bez koda**: na istom ekranu **Nemam kod: zatraži pristup** → upiši ime, klub ili lokal → **Zatraži pristup**. Kad vlasnik odobri, ulaziš sam (stranica može i da se zatvori, sačekaće te).
+
+   **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
+2. **Broj tabli** (1–12) → **Počni**.
+3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Direktna adresa aplikacije je `https://sanchezrodriguez.github.io/lokal-izdanja/turnir/`.
 
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
