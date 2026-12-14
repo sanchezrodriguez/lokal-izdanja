@@ -121,6 +121,8 @@ Brojevi tabli moraju svuda biti isti: u dodatku, na TV-u i u turniru. Dodatak se
 3. **Install**. Ako TV pita da li Downloader sme da instalira aplikacije, dozvoli.
 4. Otvori **Lokal TV**. Sam nađe server za par sekundi („Tražim Lokal server u mreži…“). Ako ne nađe, upiši adresu koju je ispisala instalacija servera i **Poveži**.
 
+**Bez TV aplikacije:** na bilo kom TV-u sa browserom (smart TV), laptopu ili monitoru otvori `lokal-server.local/ekran` (ili `IP-servera/ekran`), pa uključi ceo ekran. Prikaz je isti kao u aplikaciji, samo bez glasa za prozivke. Ligaški meč u browseru: `lokal-server.local/liga/?tv`.
+
 **Šta TV prikazuje:**
 - **Dok nema turnira:** QR kod „Organizator: skeniraj kod telefonom“ i table.
 - **Tokom turnira:** svaku tablu (SLOBODNA / DOĐITE NA TABLU / U IGRI / POTVRDITE KRAJ / PREKINUT), poene i strelice uživo, grupe ili kostur, red („Na redu“) i poslednje rezultate.
