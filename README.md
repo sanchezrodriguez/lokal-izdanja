@@ -51,11 +51,7 @@ Najbolje je dodati na početni ekran ili sačuvati kao bookmark.
 
 ## Bez servera, na jednom uređaju
 
-**https://sanchezrodriguez.github.io/lokal-izdanja/**: ista aplikacija u browseru telefona, tableta ili laptopa. Prvi put traži pristupni kod. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta.
-
-Ko više voli Android aplikaciju (radi i sa serverom i bez njega):
-
-<img src="qr-phone-app.svg" width="180" alt="QR kod: Android aplikacija Lokal turnir">
+**https://sanchezrodriguez.github.io/lokal-izdanja/**: ista aplikacija u browseru telefona, tableta ili laptopa. Prvi put traži pristupni kod; jedan kod važi na jednom uređaju. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta.
 
 ## Ažuriranje (samo)
 
@@ -63,7 +59,7 @@ Ko više voli Android aplikaciju (radi i sa serverom i bez njega):
 |---|---|
 | Server | svakog sata, **nikad dok je turnir u toku**; odmah: `sudo systemctl start lokal-update` |
 | Aplikacija organizatora (web) | dolazi sa servera, uvek iste verzije |
-| TV i Android aplikacija | „Nova verzija · Instaliraj“: jedan klik |
+| TV | „Nova verzija · Instaliraj“: jedan klik |
 | Firefox dodatak | Firefox ga ažurira sam (`updates.json` u ovom repou) |
 
 Podešavanja, PIN, stalni igrači i turnir u toku ostaju pri svakom ažuriranju.
@@ -74,7 +70,6 @@ Podešavanja, PIN, stalni igrači i turnir u toku ostaju pri svakom ažuriranju.
 |---|---|
 | `install.sh` | Instalira ili ažurira server jednom komandom |
 | `lokal-server.tar` | Server, sa web aplikacijom organizatora i aplikacijama koje nudi na `/preuzimanje` |
-| `lokal.apk` | Android aplikacija za organizatora (opciono) |
 | `lokal-tv.apk` | TV prikaz (Android TV) |
 | `lokal-autodarts-most.xpi` | Firefox dodatak, potpisan od Mozille |
 | `version.txt` | Broj verzije, po kome se serveri ažuriraju |
