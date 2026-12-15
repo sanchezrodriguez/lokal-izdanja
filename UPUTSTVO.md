@@ -42,9 +42,9 @@ Sve ide preko Wi-Fi-ja / mreže lokala. Internet treba samo Autodartsu (mini PC-
 
 | Način | Šta treba | Rezultati | Gde se otvara |
 |---|---|---|---|
-| **A. Pun lokal** | server, dodatak na mini PC-jevima, TV (preporučeno) | stižu sami iz Autodartsa | QR kod sa TV-a ili `lokal-server.local/app` |
+| **A. Pun lokal** | server, dodatak na mini PC-jevima, TV (preporučeno) | stižu sami iz Autodartsa | QR kod sa TV-a ili `lokal-server.local` |
 | **B. Lokal bez Autodartsa** | server, TV (preporučeno) | organizator upisuje | isto kao A |
-| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `https://sanchezrodriguez.github.io/lokal-izdanja/` → **Turnir** (prvi put: link sa kodom, kod ili zahtev za pristup) |
+| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `l.lokal-turnir.workers.dev` → **Samo web** (prvi put: link sa kodom, kod ili zahtev za pristup) |
 
 A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira („Lokal sam otvara lobi“). C je za turnir bilo gde (drugi lokal, kuća, turnir u gostima): ceo turnir je na jednom telefonu, tabletu ili laptopu, bez TV-a.
 
@@ -56,15 +56,15 @@ A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira (�
 
 1. Na tom računaru otvori **Terminal** i ukucaj (jedna linija):
    ```bash
-   wget -qO- https://github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/install.sh | sudo bash
+   wget -qO- l.lokal-turnir.workers.dev/instalacija | sudo bash
    ```
 2. Upiši lozinku računara (dok kucaš ne vidi se ništa, to je normalno).
 3. Instalacija pita:
    - **Koliko tabli ima lokal?** npr. `3`
    - **PIN organizatora** (samo brojevi). Njime se ulazi u aplikaciju organizatora. Zapamti ga.
-   - **Da računar dobije ime `lokal-server`?** Odgovori `D`. Tako je server uvek na `lokal-server.local` (i `lokal-server.local:8080`), bez obzira na IP adresu.
+   - **Da računar dobije ime `lokal-server`?** Odgovori `D`. Tako je server uvek na `lokal-server.local`, bez obzira na IP adresu.
 4. Na kraju ispiše adresu servera, PIN i gde su podešavanja. **Sačuvaj tu poruku** (fotografiši ekran).
-5. Provera: u Firefox-u na tom računaru otvori `http://localhost:8080/preuzimanje`. Treba da se vidi stranica „Lokal“ sa QR kodom i spiskom fajlova.
+5. Provera: u Firefox-u na tom računaru otvori `localhost`. Treba da se vidi stranica „Lokal“ sa dugmićima, QR kodom i fajlovima.
 
 Server se od sada sam pokreće kad se računar upali i sam se ažurira (poglavlje 11).
 
@@ -94,7 +94,7 @@ sudo systemctl restart lokal-server
 
 **Treba:** Firefox 140 ili noviji, play.autodarts.com otvoren i prijavljen, ta tabla povezana u Autodartsu. Ponovi za svaku tablu.
 
-1. U Firefox-u otvori `lokal-server.local` (na samom serveru: `localhost`). Ako se ne otvori, sa portom: `lokal-server.local:8080`.
+1. U Firefox-u otvori `lokal-server.local` (na samom serveru: `localhost`).
 2. Klikni **lokal-autodarts-most.xpi** → Firefox pita da li da doda dodatak → **Add / Dodaj**.
 3. Osveži stranicu (**F5**). Pojave se dugmad **„Ovaj računar je Tabla 1“, „Tabla 2“…** Klikni tablu kod koje stoji ovaj računar. Dugme postane obojeno: dodatak je podešen.
 4. Otvori play.autodarts.com i ostavi ga otvorenog.
@@ -140,7 +140,7 @@ Aplikacija za organizatora je u browseru, sa servera lokala. Ništa se ne instal
 
 ### Telefon ili tablet
 1. Poveži se na Wi-Fi lokala.
-2. Kamerom skeniraj **QR kod sa TV-a** (vidi se dok nema turnira; otvara izbor, pa **Turnir**) ili sa stranice `/preuzimanje` na monitoru bilo kog mini PC-a.
+2. Kamerom skeniraj **QR kod sa TV-a** (vidi se dok nema turnira; otvara izbor, pa **Turnir**) ili sa stranice `lokal-server.local` na monitoru bilo kog mini PC-a.
 3. Otvara se **Lokal turnir**. Adresa servera je već upisana: upiši **PIN** → **Uđi**.
 4. Preporuka: dodaj na početni ekran, pa se sledeći put otvara kao aplikacija.
    - **Android (Chrome):** meni ⋮ → *Dodaj na početni ekran* / *Instaliraj aplikaciju*.
@@ -150,10 +150,10 @@ Aplikacija za organizatora je u browseru, sa servera lokala. Ništa se ne instal
 1. Poveži laptop na Wi-Fi lokala.
 2. U browseru (Chrome, Edge, Firefox, Safari) otvori:
    ```
-   http://lokal-server.local:8080/app/
+   lokal-server.local
    ```
-   Ako se ne otvori (neki Windows računari ne znaju `.local` adrese), upiši IP adresu iz poruke instalacije, npr. `http://192.168.1.5:8080/app/`. Ili otvori `/preuzimanje` na tom serveru i klikni link pod „Organizator“.
-3. Upiši **PIN** → **Uđi** (Enter radi).
+   Ako se ne otvori (neki Windows računari ne znaju `.local` adrese), upiši IP adresu iz poruke instalacije, npr. `192.168.1.5`.
+3. **🏆 Turnir** → upiši **PIN** → **Uđi** (Enter radi).
 4. Sačuvaj kao bookmark, ili u Chrome-u/Edge-u ikonica *Instaliraj* u adresnoj liniji: otvara se u svom prozoru, kao program.
 
 ### Navigacija
@@ -243,12 +243,12 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
 ### Prvi put
 1. Prijava, samo prvi put i sa internetom, na jedan od tri načina:
    - **Link koji si dobio** (sa kodom u sebi): otvori ga na tom uređaju i ulaziš bez kucanja.
-   - **Pristupni kod**: otvori **https://sanchezrodriguez.github.io/lokal-izdanja/** → **Turnir**, upiši kod (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**.
+   - **Pristupni kod**: otvori **l.lokal-turnir.workers.dev** → **Samo web**, upiši kod (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**.
    - **Bez koda**: na istom ekranu **Nemam kod: zatraži pristup** → upiši ime, klub ili lokal → **Zatraži pristup**. Kad vlasnik odobri, ulaziš sam (stranica može i da se zatvori, sačekaće te).
 
    **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
 2. Odmah se otvara forma za turnir. **Broj tabli** podešavaš u njoj, u sekciji **Table za turnir** (− / +, 1–12).
-3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Direktna adresa aplikacije je `https://sanchezrodriguez.github.io/lokal-izdanja/turnir/`.
+3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Kratka adresa aplikacije je `l.lokal-turnir.workers.dev/turnir`.
 
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
@@ -311,7 +311,7 @@ sudo systemctl start lokal-update
 
 **Imena se ne upisuju u lobi / lobi se ne otvara**
 - Status dodatka (`about:addons` → *Lokal Autodarts most* → *Options*):
-  - „Nije podešeno“: otvori `/preuzimanje` i klikni svoju tablu (poglavlje 4).
+  - „Nije podešeno“: otvori `lokal-server.local` i klikni svoju tablu (poglavlje 4).
   - „Server nije dostupan“: mini PC nije u mreži lokala.
   - „… 401“ ili „403“: osveži play.autodarts.com (F5), prijavi se ponovo.
 - Na TV-u ta tabla nije pozvana (nema DOĐITE NA TABLU), turnir nije pokrenut, ili tabla nije u turniru („VAN TURNIRA“).
