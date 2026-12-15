@@ -2,13 +2,18 @@
 
 Turniri u pikado lokalu sa Autodarts tablama: organizator napravi turnir na telefonu, tabletu ili laptopu, mečevi sami idu na table, a TV pokazuje sve uživo i proziva igrače.
 
-**Sve na jednom mestu: https://sanchezrodriguez.github.io/lokal-izdanja/**: izaberi samo web, server i TV, ili server, TV i Autodarts
+## Zapamti samo dve adrese
 
-**Kratke adrese** (za TV i kucanje): `l.lokal-turnir.workers.dev/tv` (TV aplikacija), `/t` (turnir), `/i` (instalacija). U lokalu: `lokal-server.local/tv`, `lokal-server.local/app`.
+| Gde | Adresa | Šta je tamo |
+|---|---|---|
+| Internet | **l.lokal-turnir.workers.dev** | turnir na telefonu, instalacija, uputstva |
+| U lokalu sa serverom | **lokal-server.local** | turnir, ekran za TV, TV aplikacija, Firefox dodatak za table |
 
-**Šta je Lokal i šta dobijate: [O-LOKALU.md](O-LOKALU.md)**
+Instalacija servera, na Linux računaru u lokalu, jedna linija u terminalu:
 
-**Detaljno uputstvo, korak po korak za svaki deo i svaki način rada: [UPUTSTVO.md](UPUTSTVO.md)**
+```bash
+wget -qO- l.lokal-turnir.workers.dev/instalacija | sudo bash
+```
 
 Ovde su samo gotovi fajlovi za instaliranje. Izvorni kod nije javan.
 
@@ -34,30 +39,30 @@ Sve radi u mreži lokala. Internet treba samo Autodartsu i za ažuriranje.
 **1. Server:** na Linux računaru (Ubuntu) u lokalu, u terminalu:
 
 ```bash
-wget -qO- https://github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/install.sh | sudo bash
+wget -qO- l.lokal-turnir.workers.dev/instalacija | sudo bash
 ```
 
-Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je server uvek na `http://lokal-server.local:8080`.
+Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je sve u lokalu uvek na `lokal-server.local`.
 
-**2. Mini PC kod svake table:** Firefox → `http://lokal-server.local:8080/preuzimanje` → `lokal-autodarts-most.xpi` → F5 → „Ovaj računar je Tabla N“. Na samom serveru umesto `lokal-server.local` ide `localhost`.
+**2. Mini PC kod svake table:** Firefox → `lokal-server.local` → `lokal-autodarts-most.xpi` → F5 → „Ovaj računar je Tabla N“. Na samom serveru umesto `lokal-server.local` ide `localhost`.
 
 **3. TV (Android TV):** aplikacija *Downloader* → upiši
 
 ```
-github.com/sanchezrodriguez/lokal-izdanja/releases/latest/download/lokal-tv.apk
+lokal-server.local/tv
 ```
 
 → Install → otvori **Lokal TV**. Server nalazi sama.
 
 **4. Organizator** (na Wi-Fi-ju lokala):
 - **telefon / tablet:** skeniraj QR kod sa TV-a (vidi se dok nema turnira) → PIN. Radi i na iPhone-u, ništa se ne instalira.
-- **laptop:** browser → `http://lokal-server.local:8080/app/` → PIN.
+- **laptop:** browser → `lokal-server.local` → **Turnir** → PIN.
 
 Najbolje je dodati na početni ekran ili sačuvati kao bookmark.
 
 ## Bez servera, na jednom uređaju
 
-**https://sanchezrodriguez.github.io/lokal-izdanja/** → **Turnir**: ista aplikacija u browseru telefona, tableta ili laptopa. Prvi put: link sa kodom, pristupni kod ili zahtev za pristup (vlasnik odobri); jedan pristup važi na jednom uređaju. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta.
+**l.lokal-turnir.workers.dev** → **Samo web**: ista aplikacija u browseru telefona, tableta ili laptopa. Prvi put: link sa kodom, pristupni kod ili zahtev za pristup (vlasnik odobri); jedan pristup važi na jednom uređaju. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta.
 
 ## Ažuriranje (samo)
 
