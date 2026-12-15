@@ -248,7 +248,7 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
 
    **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
 2. Odmah se otvara forma za turnir. **Broj tabli** podešavaš u njoj, u sekciji **Table za turnir** (− / +, 1–12).
-3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Kratka adresa aplikacije je `l.lokal-turnir.workers.dev/turnir`.
+3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Kratka adresa je `l.lokal-turnir.workers.dev/turnir` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
 
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
