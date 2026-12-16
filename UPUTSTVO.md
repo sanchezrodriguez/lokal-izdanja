@@ -253,6 +253,11 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
 
+### Uživo za igrače i publiku
+Ispod naslova turnira je kartica **📡 Uživo za igrače i publiku** sa linkom (npr. `turnirdarts.rs/g/krj2zpxh`). Dodirni **Pošalji link** (Viber, WhatsApp…) ili **QR kod** pa neka ga skeniraju. Ko otvori link vidi isto što i TV u lokalu: table, grupe ili kostur, ko je na redu i poslednje rezultate, i osvežava se samo. Ne treba im prijava. Otvoren na TV-u sa browserom, to je TV ekran lokala i bez servera.
+
+Turnir ide na internet posle svake promene, kad god uređaj ima internet (bez njega sve radi i dalje, a šalje se kasnije). Svaki turnir ima svoj link. Šalje se samo turnir, ne i lista tvojih stalnih igrača. Turnir koji se mesec dana ne menja nestaje sa linka.
+
 ### Važno
 - Turnir i stalni igrači su **samo na tom uređaju i u tom browseru**. Drugi browser ili drugi telefon ne vidi taj turnir.
 - **Brisanje podataka browsera** (istorija, „kolačići i podaci sajtova“) briše i turnir. Ne radi to usred turnira.
