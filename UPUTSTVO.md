@@ -156,6 +156,13 @@ Aplikacija za organizatora je u browseru, sa servera lokala. Ništa se ne instal
 3. **🏆 Turnir** → upiši **PIN** → **Uđi** (Enter radi).
 4. Sačuvaj kao bookmark, ili u Chrome-u/Edge-u ikonica *Instaliraj* u adresnoj liniji: otvara se u svom prozoru, kao program.
 
+### Jedan uređaj vodi, ostali gledaju
+Turnir (i ligaški meč) na serveru **vodi samo jedan uređaj**: onaj koji prvi nešto promeni (napravi turnir, upiše rezultat). Svi ostali sa PIN-om vide **👀 Samo pregled**: sve uživo, bez dugmadi za menjanje.
+
+- Na uređaju koji vodi je kartica **📱 Turnir vodiš sa ovog uređaja** sa dugmetom **Prepusti vođenje** (kod lige isto dugme je kod rezultata). Posle toga turnir vodi prvi uređaj sa PIN-om koji nešto promeni.
+- Kad se turnir obriše ili prekine (ili se ligaški meč zatvori), sledeći može da vodi bilo ko.
+- **Ako se uređaju koji vodi isprazni baterija ili se pokvari**, a nije stigao da prepusti: restart servera oslobađa vođenje (`sudo systemctl restart lokal-server`; turnir i rezultati ostaju).
+
 ### Navigacija
 - **Nazad** (dugme browsera, prevlačenje na telefonu, Alt+← na laptopu) radi kao korak unazad: sa turnira koji još nije počeo vraća na popunjenu formu, sa forme za novi turnir vraća na završeni turnir.
 - **Odjava** (gore desno) briše PIN sa ovog uređaja. Turnir na serveru ostaje.
@@ -182,7 +189,7 @@ U aplikaciji organizatora, ekran **Novi turnir**:
    | **Eliminacija** | meč za treće mesto |
    | **Dupla eliminacija** | odlučujući meč u velikom finalu (ako pobednik gubitničke grane dobije veliko finale) |
 
-   **Legovi** (na koliko dobijenih legova se igra), po fazi: grupe / mečevi u tabeli, eliminacija ili pobednička grana, **gubitnička grana**, finale ili veliko finale. Vidi se i uz svaki meč („do 3 lega“) i iznad svakog kola u kosturu.
+   **Legovi** (na koliko dobijenih legova se igra), po fazi: grupe / mečevi u tabeli, eliminacija ili pobednička grana, **gubitnička grana**, finale ili veliko finale. Vidi se i uz svaki meč („do 3 lega“) i iznad svakog kola u kosturu. Iznad su dva načina da se to kaže: **Do N legova** („do 3 lega“) ili **Najbolje od N** („najbolje od 5“); to je isti meč (ko prvi dobije 3), samo piše kako je u lokalu navika. Autodarts ga igra isto.
 4. **Table za turnir:** koje table učestvuju (one sa upaljenim mini PC-jem su već izabrane). **Finale na tabli:** *Bilo kojoj* ili određena tabla (npr. ona kod TV-a). Finale tada čeka tu tablu.
 5. **Autodarts lobi** (samo sa serverom)
    - **Lokal sam otvara lobi** uključeno: na pozvanoj tabli lobi se otvori sam sa izabranom igrom: **301 / 501 / 701** (Double out, Double in) ili **Cricket** (Cut throat), i **Bull-off**.
