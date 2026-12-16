@@ -70,21 +70,11 @@ Server se od sada sam pokreće kad se računar upali i sam se ažurira (poglavlj
 
 **Preporuka za ruter:** ako možeš, u ruteru rezerviši IP adresu za server (DHCP reservation). Nije obavezno, jer `lokal-server.local` radi i kad se adresa promeni.
 
-**Podešavanja kasnije** (na serveru, u terminalu):
-```bash
-sudo nano /etc/lokal/lokal.env
-```
-| Red | Šta je |
-|---|---|
-| `ADMIN_PIN=1234` | PIN organizatora |
-| `BOARDS=3` | broj tabli |
-| `AUTO_UPDATE=da` | samo ažuriranje (`ne`: isključeno) |
-| `AZURE_SPEECH_KEY=` | ključ za lep glas najava na TV-u (prazno: glas TV-a) |
+**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, broj tabli, PIN, NS Dart Liga (uključena ili ne), glas za prozivke i Azure ključ, i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
 
-Sačuvaj sa `Ctrl+O`, `Enter`, izađi sa `Ctrl+X`, pa:
-```bash
-sudo systemctl restart lokal-server
-```
+**Lokal na internetu (uživo, telefoni sami nađu server):** posle instalacije server sam zatraži pristup od vlasnika Lokala, pod nazivom lokala. Kad ga vlasnik odobri, turnir sa servera je uživo za sve (link i QR kod na TV-u), ligaški meč ide na stranicu Uživo, a `turnirdarts.rs` na telefonu u lokalu sam ponudi „Otvori na serveru“. Ništa se ne kuca. Ako lokal to ne želi: `CLOUD=ne` u `/etc/lokal/lokal.env`.
+
+(Ručno, u terminalu, i dalje može: `sudo nano /etc/lokal/lokal.env`, pa `sudo systemctl restart lokal-server`. Ono što je sačuvano u browseru važi preko tog fajla.)
 
 **Stalni igrači:** imena koja aplikacija nudi pri pravljenju turnira. Pune se sama (svaki novi igrač sa kvačicom se pamti), a početni spisak je u `/etc/lokal/players.txt`.
 
@@ -94,12 +84,17 @@ sudo systemctl restart lokal-server
 
 **Treba:** Firefox 140 ili noviji, play.autodarts.com otvoren i prijavljen, ta tabla povezana u Autodartsu. Ponovi za svaku tablu.
 
-1. U Firefox-u otvori `lokal-server.local` (na samom serveru: `localhost`).
-2. Klikni **lokal-autodarts-most.xpi** → Firefox pita da li da doda dodatak → **Add / Dodaj**.
-3. Osveži stranicu (**F5**). Pojave se dugmad **„Ovaj računar je Tabla 1“, „Tabla 2“…** Klikni tablu kod koje stoji ovaj računar. Dugme postane obojeno: dodatak je podešen.
-4. Otvori play.autodarts.com i ostavi ga otvorenog.
+1. Na računaru table otvori terminal (**Ctrl+Alt+T**) i upiši jednu liniju, **bez sudo**:
+   ```
+   wget -qO- lokal-server.local/tabla | bash
+   ```
+   (Ako ne prođe: `wget -qO- lokal-server.local:8080/tabla | bash`.) Od tada se Firefox sa play.autodarts.com otvara sam posle svakog uključenja, a sada se otvori i stranica servera.
+2. Na toj stranici klikni **lokal-autodarts-most.xpi** → Firefox pita da li da doda dodatak → **Add / Dodaj**.
+3. Osveži stranicu (**F5**). Pojave se dugmad **„Ovaj računar je Tabla 1“, „Tabla 2“…** Klikni tablu kod koje stoji ovaj računar. Dugme postane obojeno: dodatak je podešen. **Adresu servera ne upisuješ nigde:** dodatak sam nalazi server u mreži lokala, i ponovo ga nađe ako ruter serveru da drugu adresu.
+4. Otvori play.autodarts.com, prijavi se i ostavi ga otvorenog.
+5. Da se računar posle struje uključi sam do Autodartsa: *Podešavanja → Sistem → Korisnici → Automatska prijava*.
 
-**Provera:** `about:addons` → *Lokal Autodarts most* → *Options*. Na dnu piše status („Poslednje slanje: … OK“ kad je sve u redu).
+**Provera:** `about:addons` → *Lokal Autodarts most* → *Options*. Tu piše koji je server pronađen, a na dnu status („Poslednje slanje: … OK“ kad je sve u redu). Polje za adresu servera popuni samo ako ga dodatak ne nađe sam.
 
 Brojevi tabli moraju svuda biti isti: u dodatku, na TV-u i u turniru. Dodatak se posle sam ažurira.
 
@@ -173,7 +168,9 @@ Turnir (i ligaški meč) na serveru **vodi samo jedan uređaj**: onaj koji prvi 
 
 ## 7. Pravljenje turnira
 
-U aplikaciji organizatora, ekran **Novi turnir**:
+U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja svaki put: **naziv**, **igrači** i **format**. Sve ostalo (detalji formata, legovi, table, igra, žreb) je ispod, sklopljeno u **Više podešavanja**: jedan red ispod tog naslova kaže šta je izabrano (npr. „Grupe 2 · dalje po 2 · do 2 / 3 / 3 lega · 501 DO · table 1–3“), a dodir ga otvara. Ako je red crven, nijedna tabla nije izabrana.
+
+**Pamti se poslednji turnir:** forma počinje sa podešavanjima turnira koji je poslednji napravljen na tom telefonu ili računaru (format, legovi, igra, žreb), bez naziva i igrača. Za običan turnirski petak dovoljno je upisati naziv, dodirnuti igrače i **Napravi turnir**.
 
 1. **Naziv turnira**, npr. „Petak 501“.
 2. **Igrači**
@@ -181,7 +178,7 @@ U aplikaciji organizatora, ekran **Novi turnir**:
    - **Stalni igrači:** dodirni ko igra večeras (*Prikaži sve* za ceo spisak; *Uredi* → dodir sklanja ime sa spiska).
    - **Novi igrači:** upiši u polje, jedno ime u redu. Ispod svaki ima kvačicu: štikliran se pamti među stalnima, bez kvačice igra samo ovaj turnir.
    - **Parovi:** sa **Nasumični parovi** aplikacija sama spaja izabrane igrače. Bez toga dodirni dva igrača da napraviš par, a nove parove upiši kao `Ana & Boki` (jedan par u redu). Par igra kao jedan igrač, sa zajedničkim poenima.
-3. **Format**
+3. **Format:** dodir na jedan od četiri. Njegova podešavanja su u **Više podešavanja** → *Grupe, eliminacija i legovi*:
    | Format | Podešavanja |
    |---|---|
    | **Grupe pa eliminacija** | broj grupa, koliko ide dalje iz svake grupe, meč za treće mesto |
@@ -190,6 +187,7 @@ U aplikaciji organizatora, ekran **Novi turnir**:
    | **Dupla eliminacija** | odlučujući meč u velikom finalu (ako pobednik gubitničke grane dobije veliko finale) |
 
    **Legovi** (na koliko dobijenih legova se igra), po fazi: grupe / mečevi u tabeli, eliminacija ili pobednička grana, **gubitnička grana**, finale ili veliko finale. Vidi se i uz svaki meč („do 3 lega“) i iznad svakog kola u kosturu. Iznad su dva načina da se to kaže: **Do N legova** („do 3 lega“) ili **Najbolje od N** („najbolje od 5“); to je isti meč (ko prvi dobije 3), samo piše kako je u lokalu navika. Autodarts ga igra isto.
+   Tačke 4–6 su takođe u **Više podešavanja**.
 4. **Table za turnir:** koje table učestvuju (one sa upaljenim mini PC-jem su već izabrane). **Finale na tabli:** *Bilo kojoj* ili određena tabla (npr. ona kod TV-a). Finale tada čeka tu tablu.
 5. **Autodarts lobi** (samo sa serverom)
    - **Lokal sam otvara lobi** uključeno: na pozvanoj tabli lobi se otvori sam sa izabranom igrom: **301 / 501 / 701** (Double out, Double in) ili **Cricket** (Cut throat), i **Bull-off**.
@@ -254,8 +252,8 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
    - **Bez koda**: na istom ekranu **Nemam kod: zatraži pristup** → upiši ime, klub ili lokal → **Zatraži pristup**. Kad vlasnik odobri, ulaziš sam (stranica može i da se zatvori, sačekaće te).
 
    **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
-2. Odmah se otvara forma za turnir. **Broj tabli** podešavaš u njoj, u sekciji **Table za turnir** (− / +, 1–12).
-3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Kratka adresa je `turnirdarts.rs/turnir` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
+2. Odmah se otvara forma za turnir. **Broj tabli** podešavaš u njoj: **Više podešavanja** → **Table za turnir** (− / +, 1–12).
+3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Adresa je `turnirdarts.rs` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
 
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
@@ -303,7 +301,7 @@ sudo systemctl start lokal-update
 | Log uživo (izlaz Ctrl+C) | `journalctl -u lokal-server -f` |
 | Da li radi (izlaz q) | `systemctl status lokal-server` |
 | Ponovo pokreni | `sudo systemctl restart lokal-server` |
-| Podešavanja | `sudo nano /etc/lokal/lokal.env` |
+| Podešavanja | u browseru: `lokal-server.local/podesavanja` (ili `sudo nano /etc/lokal/lokal.env`) |
 
 **Telefon, tablet ili laptop ne otvara aplikaciju / „Server nije dostupan“**
 - Uređaj nije na Wi-Fi-ju lokala, ili je na „gost“ mreži. Prebaci ga na mrežu na kojoj su mini PC-jevi, ili u ruteru isključi „client isolation“ / „AP isolation“.
@@ -314,7 +312,7 @@ sudo systemctl start lokal-update
 - Uređaj je na mobilnom internetu ili drugoj mreži. Poveži ga na Wi-Fi lokala.
 
 **„Pogrešan PIN organizatora“**
-- PIN je `ADMIN_PIN` u `/etc/lokal/lokal.env`. Posle izmene obavezno `sudo systemctl restart lokal-server`.
+- PIN se menja u `lokal-server.local/podesavanja` (treba stari PIN). Ako je zaboravljen: na serveru `grep ADMIN_PIN /etc/lokal/lokal.env /var/lib/lokal/podesavanja.env` pokaže ga (važi poslednji).
 
 **TV ne nalazi server** („Tražim Lokal server u mreži…“ ne prestaje)
 - TV nije u istoj mreži kao server (gost Wi-Fi).
