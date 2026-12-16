@@ -143,8 +143,9 @@ Aplikacija za organizatora je u browseru, sa servera lokala. Ništa se ne instal
 
 ### Laptop
 1. Poveži laptop na Wi-Fi lokala.
-2. U browseru (Chrome, Edge, Firefox, Safari) otvori **`turnirdarts.rs`**: na Wi-Fi-ju lokala za tri sekunde sama otvori server lokala (piše „Otvaram server lokala…“; **Ostani na sajtu** to prekida). Adresa piše i na TV-u, ispod QR koda: „Na laptopu: turnirdarts.rs“.
-   - Bez interneta, ili ako server još nije odobren za oblak: otvori `lokal-server.local`, a ako se ni to ne otvori (neki Windows računari ne znaju `.local` adrese), IP adresu koja piše na TV-u, npr. `192.168.1.5`.
+2. U browseru (Chrome, Edge, Firefox, Safari) otvori **`lokal-server.local`** (piše i na TV-u, ispod QR koda: „Na laptopu: lokal-server.local“).
+   - Ako se ne otvori (neki Windows računari ne znaju `.local` adrese), upiši adresu sa TV-a ispod nje, npr. `192.168.1.5`.
+   - Ili otvori `turnirdarts.rs`: na Wi-Fi-ju lokala gore ponudi **📍 Otvori na serveru**.
 3. **🏆 Turnir** → upiši **PIN** → **Uđi** (Enter radi).
 4. Sačuvaj kao bookmark, ili u Chrome-u/Edge-u ikonica *Instaliraj* u adresnoj liniji: otvara se u svom prozoru, kao program, a PIN se pamti.
 
