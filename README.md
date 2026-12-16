@@ -6,13 +6,13 @@ Turniri u pikado lokalu sa Autodarts tablama: organizator napravi turnir na tele
 
 | Gde | Adresa | Šta je tamo |
 |---|---|---|
-| Internet | **l.lokal-turnir.workers.dev** | turnir na telefonu, instalacija, uputstva |
+| Internet | **turnirdarts.rs** | turnir na telefonu, instalacija, uputstva |
 | U lokalu sa serverom | **lokal-server.local** | turnir, ekran za TV, TV aplikacija, Firefox dodatak za table |
 
 Instalacija servera, na Linux računaru u lokalu, jedna linija u terminalu:
 
 ```bash
-wget -qO- l.lokal-turnir.workers.dev/instalacija | sudo bash
+wget -qO- turnirdarts.rs/instalacija | sudo bash
 ```
 
 Ovde su samo gotovi fajlovi za instaliranje. Izvorni kod nije javan.
@@ -39,7 +39,7 @@ Sve radi u mreži lokala. Internet treba samo Autodartsu i za ažuriranje.
 **1. Server:** na Linux računaru (Ubuntu) u lokalu, u terminalu:
 
 ```bash
-wget -qO- l.lokal-turnir.workers.dev/instalacija | sudo bash
+wget -qO- turnirdarts.rs/instalacija | sudo bash
 ```
 
 Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je sve u lokalu uvek na `lokal-server.local`.
@@ -62,7 +62,7 @@ Najbolje je dodati na početni ekran ili sačuvati kao bookmark.
 
 ## Bez servera, na jednom uređaju
 
-**l.lokal-turnir.workers.dev** → **Samo web**: ista aplikacija u browseru telefona, tableta ili laptopa. Prvi put: link sa kodom, pristupni kod ili zahtev za pristup (vlasnik odobri); jedan pristup važi na jednom uređaju. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta.
+**turnirdarts.rs** → **Samo web**: ista aplikacija u browseru telefona, tableta ili laptopa. Prvi put: link sa kodom, pristupni kod ili zahtev za pristup (vlasnik odobri); jedan pristup važi na jednom uređaju. Turnir se vodi i čuva na tom uređaju, bez servera, TV-a i Autodartsa; rezultate upisuješ ti. Posle prvog otvaranja radi i bez interneta.
 
 ## Ažuriranje (samo)
 
