@@ -4,7 +4,7 @@
 
 Nema papira, nema vikanja „ko je sledeći“ i nema prepisivanja rezultata.
 
-Sve na jednoj adresi: **l.lokal-turnir.workers.dev** (turnir, instalacija, uputstva). U lokalu sa serverom: **lokal-server.local**. Postavljanje i korišćenje, korak po korak: [uputstvo](UPUTSTVO.md).
+Sve na jednoj adresi: **turnirdarts.rs** (turnir, instalacija, uputstva). U lokalu sa serverom: **lokal-server.local**. Postavljanje i korišćenje, korak po korak: [uputstvo](UPUTSTVO.md).
 
 ---
 
