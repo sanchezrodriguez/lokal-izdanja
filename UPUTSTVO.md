@@ -44,7 +44,7 @@ Sve ide preko Wi-Fi-ja / mreže lokala. Internet treba samo Autodartsu (mini PC-
 |---|---|---|---|
 | **A. Pun lokal** | server, dodatak na mini PC-jevima, TV (preporučeno) | stižu sami iz Autodartsa | QR kod sa TV-a ili `lokal-server.local` |
 | **B. Lokal bez Autodartsa** | server, TV (preporučeno) | organizator upisuje | isto kao A |
-| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `l.lokal-turnir.workers.dev` → **Samo web** (prvi put: link sa kodom, kod ili zahtev za pristup) |
+| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `turnirdarts.rs` → **Samo web** (prvi put: link sa kodom, kod ili zahtev za pristup) |
 
 A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira („Lokal sam otvara lobi“). C je za turnir bilo gde (drugi lokal, kuća, turnir u gostima): ceo turnir je na jednom telefonu, tabletu ili laptopu, bez TV-a.
 
@@ -56,7 +56,7 @@ A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira (�
 
 1. Na tom računaru otvori **Terminal** i ukucaj (jedna linija):
    ```bash
-   wget -qO- l.lokal-turnir.workers.dev/instalacija | sudo bash
+   wget -qO- turnirdarts.rs/instalacija | sudo bash
    ```
 2. Upiši lozinku računara (dok kucaš ne vidi se ništa, to je normalno).
 3. Instalacija pita:
@@ -116,7 +116,7 @@ Brojevi tabli moraju svuda biti isti: u dodatku, na TV-u i u turniru. Dodatak se
    ```
    (sa servera lokala; ako TV ne zna `.local` adrese, IP servera, npr. `192.168.1.5/tv`), ili sa interneta:
    ```
-   l.lokal-turnir.workers.dev/tv
+   turnirdarts.rs/tv
    ```
 3. **Install**. Ako TV pita da li Downloader sme da instalira aplikacije, dozvoli.
 4. Otvori **Lokal TV**. Sam nađe server za par sekundi („Tražim Lokal server u mreži…“). Ako ne nađe, upiši adresu koju je ispisala instalacija servera i **Poveži**.
@@ -243,12 +243,12 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
 ### Prvi put
 1. Prijava, samo prvi put i sa internetom, na jedan od tri načina:
    - **Link koji si dobio** (sa kodom u sebi): otvori ga na tom uređaju i ulaziš bez kucanja.
-   - **Pristupni kod**: otvori **l.lokal-turnir.workers.dev** → **Samo web**, upiši kod (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**.
+   - **Pristupni kod**: otvori **turnirdarts.rs** → **Samo web**, upiši kod (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**.
    - **Bez koda**: na istom ekranu **Nemam kod: zatraži pristup** → upiši ime, klub ili lokal → **Zatraži pristup**. Kad vlasnik odobri, ulaziš sam (stranica može i da se zatvori, sačekaće te).
 
    **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
 2. Odmah se otvara forma za turnir. **Broj tabli** podešavaš u njoj, u sekciji **Table za turnir** (− / +, 1–12).
-3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Kratka adresa je `l.lokal-turnir.workers.dev/turnir` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
+3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Kratka adresa je `turnirdarts.rs/turnir` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
 
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
