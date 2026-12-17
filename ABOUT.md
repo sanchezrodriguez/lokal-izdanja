@@ -27,7 +27,7 @@ Everything at one address: **turnirdarts.rs** (the tournament, installation, gui
 ### 📺 The TV at the venue
 - Every board live: who plays, points, legs, the darts of the current turn.
 - Groups with tables, the knockout bracket, who's next, the latest results, and the podium at the end.
-- **Calls by voice**: "Stefan versus Nikola, to board two." In a natural voice (with an Azure account) or the TV's own voice, in the venue's language.
+- **Calls by voice**: "Stefan versus Nikola, to board two." In the TV's own voice, in the venue's language.
 - The TV finds the server on the network by itself, no setup.
 
 ### 📡 Live for everyone
@@ -78,4 +78,4 @@ Signing in to the site is once per device: the link you got (no typing), an acce
 
 ## Privacy and data
 
-Tournaments and players' names stay on the server at the venue (or on one device in "phone only"). A tournament goes online only for its live link and the list of live tournaments; the list of regular players never does. The text of the calls goes to the Azure voice only when it is switched on.
+Tournaments and players' names stay on the server at the venue (or on one device in "phone only"). A tournament goes online only for its live link and the list of live tournaments; the list of regular players never does.
