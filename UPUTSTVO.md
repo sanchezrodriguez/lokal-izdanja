@@ -1,6 +1,6 @@
 # 🎯 Lokal turnir: uputstvo
 
-Sve što treba da se Lokal postavi i koristi, korak po korak, za svaki način rada.
+Sve što treba da se Lokal postavi i koristi, korak po korak, za svaki način rada. In English: [the guide](GUIDE.md).
 
 **Sadržaj**
 
@@ -38,6 +38,8 @@ Organizator (telefon / tablet / laptop) ──► Lokal server ◄── Firefox
 
 Sve ide preko Wi-Fi-ja / mreže lokala. Internet treba samo Autodartsu (mini PC-jevima kod tabli) i za ažuriranje. Igračima ne treba ništa.
 
+**Jezik:** svaki telefon, tablet i browser ima svoj prekidač **SR · EN** gore (počinje na jeziku uređaja). TV, prozivke i stranice servera su na jeziku lokala, koji se bira na serveru (poglavlje 3).
+
 ## 2. Tri načina rada
 
 | Način | Šta treba | Rezultati | Gde se otvara |
@@ -60,6 +62,7 @@ A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira (�
    ```
 2. Upiši lozinku računara (dok kucaš ne vidi se ništa, to je normalno).
 3. Instalacija pita:
+   - **Jezik / Language** (`sr` ili `en`): jezik TV-a, prozivki i stranica servera. Ponudi jezik računara.
    - **Koliko tabli ima lokal?** npr. `3`
    - **PIN organizatora** (samo brojevi). Njime se ulazi u aplikaciju organizatora. Zapamti ga.
    - **Da računar dobije ime `lokal-server`?** Odgovori `D`. Tako je server uvek na `lokal-server.local`, bez obzira na IP adresu.
@@ -70,7 +73,7 @@ Server se od sada sam pokreće kad se računar upali i sam se ažurira (poglavlj
 
 **Preporuka za ruter:** ako možeš, u ruteru rezerviši IP adresu za server (DHCP reservation). Nije obavezno, jer `lokal-server.local` radi i kad se adresa promeni.
 
-**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, broj tabli, PIN, NS Dart Liga (uključena ili ne), glas za prozivke i Azure ključ, i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
+**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, **jezik** (srpski ili engleski: TV, prozivke i stranice servera), broj tabli, PIN, NS Dart Liga (uključena ili ne), glas za prozivke i Azure ključ, i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
 
 **Lokal na internetu (uživo, telefoni sami nađu server):** posle instalacije server sam zatraži pristup od vlasnika Lokala, pod nazivom lokala. Kad ga vlasnik odobri, turnir sa servera je uživo za sve (link i QR kod na TV-u), ligaški meč ide na stranicu Uživo, a `turnirdarts.rs` na telefonu u lokalu sam ponudi „Otvori na serveru“. Ništa se ne kuca. Ako lokal to ne želi: `CLOUD=ne` u `/etc/lokal/lokal.env`.
 
@@ -159,6 +162,7 @@ Turnir (i ligaški meč) na serveru **vodi samo jedan uređaj**: onaj koji prvi 
 ### Navigacija
 - **Nazad** (dugme browsera, prevlačenje na telefonu, Alt+← na laptopu) radi kao korak unazad: sa turnira koji još nije počeo vraća na popunjenu formu, sa forme za novi turnir vraća na završeni turnir.
 - **Odjava** (gore desno) briše PIN sa ovog uređaja. Turnir na serveru ostaje.
+- **SR · EN** (gore desno) menja jezik ovog uređaja.
 - Na širokom ekranu (tablet položen, laptop) turnir je u dve kolone: levo table i red, desno grupe i kostur.
 
 
