@@ -73,7 +73,7 @@ Server se od sada sam pokreće kad se računar upali i sam se ažurira (poglavlj
 
 **Preporuka za ruter:** ako možeš, u ruteru rezerviši IP adresu za server (DHCP reservation). Nije obavezno, jer `lokal-server.local` radi i kad se adresa promeni.
 
-**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, **jezik** (srpski ili engleski: TV, prozivke i stranice servera), broj tabli, PIN, NS Dart Liga (uključena ili ne), glas za prozivke i Azure ključ, i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
+**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, **jezik** (srpski ili engleski: TV, prozivke i stranice servera), broj tabli, PIN, NS Dart Liga (uključena ili ne) i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
 
 **Lokal na internetu (uživo, telefoni sami nađu server):** posle instalacije server sam zatraži pristup od vlasnika Lokala, pod nazivom lokala. Kad ga vlasnik odobri, turnir sa servera je uživo za sve (link i QR kod na TV-u), ligaški meč ide na stranicu Uživo, a `turnirdarts.rs` na telefonu u lokalu sam ponudi „Otvori na serveru“. Ništa se ne kuca. Ako lokal to ne želi: `CLOUD=ne` u `/etc/lokal/lokal.env`.
 
@@ -126,7 +126,7 @@ Brojevi tabli moraju svuda biti isti: u dodatku, na TV-u i u turniru. Dodatak se
 - **Tokom turnira:** svaku tablu (SLOBODNA / DOĐITE NA TABLU / U IGRI / POTVRDITE KRAJ / PREKINUT), poene i strelice uživo, grupe ili kostur, red („Na redu“) i poslednje rezultate.
 - **Kraj:** podijum, dok organizator ne napravi novi turnir ili sklone turnir sa TV-a.
 
-**Najave:** kad meč dobije tablu, TV zazvoni i kaže npr. „Stefan i Nikola, na tablu dva.“ Bez Azure ključa govori glas samog TV-a. Za lepši glas upiši `AZURE_SPEECH_KEY` u podešavanja servera (poglavlje 3).
+**Najave:** kad meč dobije tablu, TV zazvoni i kaže npr. „Stefan i Nikola, na tablu dva.“ Govori glasom samog TV-a, na jeziku lokala. Glas se menja u podešavanjima TV-a: *Podešavanja → Podešavanja uređaja → Pristupačnost → Pretvaranje teksta u govor* (na nekim TV-ima malo drugačije). Tu su mehanizam (npr. Google), **brzina govora**, **visina glasa** i preuzimanje glasa za jezik (npr. srpski ili hrvatski). Lokal sam bira srpski, a ako ga TV nema, hrvatski ili bosanski; bez njih TV ne proziva glasom.
 
 ---
 
@@ -320,6 +320,9 @@ sudo systemctl start lokal-update
 - TV nije u istoj mreži kao server (gost Wi-Fi).
 - Neki ruteri ne propuštaju traženje između Wi-Fi-ja i kabla: upiši adresu servera ručno i **Poveži**.
 - Kad izgubi vezu, TV posle 10 sekundi sam ponovo traži server. **Promeni server** (gore desno) vraća na traženje.
+
+**TV ne proziva igrače glasom**
+- TV nema glas za jezik lokala: u podešavanjima TV-a, *Pristupačnost → Pretvaranje teksta u govor*, preuzmi srpski (ili hrvatski) glas, pa pojačaj zvuk TV-a (poglavlje 5).
 
 **Imena se ne upisuju u lobi / lobi se ne otvara**
 - Status dodatka (`about:addons` → *Lokal Autodarts most* → *Options*):
