@@ -26,7 +26,7 @@ Sve na jednoj adresi: **turnirdarts.rs** (turnir, instalacija, uputstva). U loka
 ### 📺 TV u lokalu
 - Svaka tabla uživo: ko igra, poeni, legovi, strelice tekućeg poteza.
 - Grupe sa tabelama, kostur nokauta, ko je sledeći, poslednji rezultati, a na kraju podijum.
-- **Prozivka glasom**: „Stefan i Nikola, na tablu dva.“ Prirodnim srpskim glasom (uz Azure nalog) ili glasom samog TV-a.
+- **Prozivka glasom**: „Stefan i Nikola, na tablu dva.“ Glasom samog TV-a, na jeziku lokala.
 - TV sam pronađe server u mreži, bez podešavanja.
 
 ### 🔁 Bez brige o održavanju
@@ -73,4 +73,4 @@ Prijava na sajt je jednom po uređaju: link koji ste dobili (bez kucanja), prist
 
 ## Privatnost i podaci
 
-Turniri i imena igrača ostaju na serveru u lokalu (ili na jednom uređaju u načinu „samo telefon“). Ništa se ne šalje na tuđe servere, osim teksta prozivki Azure glasu kada je on uključen.
+Turniri i imena igrača ostaju na serveru u lokalu (ili na jednom uređaju u načinu „samo telefon“). Turnir ide na internet samo za svoj link uživo i listu turnira uživo; spisak stalnih igrača nikad.
