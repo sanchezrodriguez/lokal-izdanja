@@ -2,6 +2,8 @@
 
 Turniri u pikado lokalu sa Autodarts tablama: organizator napravi turnir na telefonu, tabletu ili laptopu, mečevi sami idu na table, a TV pokazuje sve uživo i proziva igrače.
 
+**In English:** darts tournaments at a venue with Autodarts boards: the organiser makes a tournament on a phone, tablet or laptop, matches go to the boards by themselves, and the TV shows everything live and calls the players. Every app has an SR · EN switch. See [What Lokal is](ABOUT.md) and [the guide](GUIDE.md), or [turnirdarts.rs](https://turnirdarts.rs). Install the server on a Linux computer at the venue with `wget -qO- turnirdarts.rs/instalacija | sudo bash` (it asks for the language).
+
 ## Zapamti samo dve adrese
 
 | Gde | Adresa | Šta je tamo |
@@ -42,7 +44,7 @@ Sve radi u mreži lokala. Internet treba samo Autodartsu i za ažuriranje.
 wget -qO- turnirdarts.rs/instalacija | sudo bash
 ```
 
-Pita broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je sve u lokalu uvek na `lokal-server.local`.
+Pita jezik, broj tabli i PIN organizatora i računaru daje ime `lokal-server`, pa je sve u lokalu uvek na `lokal-server.local`.
 
 **2. Mini PC kod svake table:** Firefox → `lokal-server.local` → `lokal-autodarts-most.xpi` → F5 → „Ovaj računar je Tabla N“. Na samom serveru umesto `lokal-server.local` ide `localhost`.
 
