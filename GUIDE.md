@@ -73,7 +73,7 @@ From now on the server starts by itself when the computer is switched on, and up
 
 **For the router:** if you can, reserve an IP address for the server in the router (DHCP reservation). It isn't required: `lokal-server.local` works even when the address changes.
 
-**Settings later: in the browser, no terminal.** From any phone or computer on the venue's Wi-Fi open `lokal-server.local` → **⚙️ Settings** (or straight `lokal-server.local/podesavanja`) → the organiser's PIN. There you find the venue's name and **language**, the number of boards, the PIN, the voice for calls and the Azure key, and new versions. **Save**: the server restarts by itself, at once if nothing is running, else as soon as the tournament ends.
+**Settings later: in the browser, no terminal.** From any phone or computer on the venue's Wi-Fi open `lokal-server.local` → **⚙️ Settings** (or straight `lokal-server.local/podesavanja`) → the organiser's PIN. There you find the venue's name and **language**, the number of boards, the PIN, and new versions. **Save**: the server restarts by itself, at once if nothing is running, else as soon as the tournament ends.
 
 **Lokal on the internet (live, phones find the server by themselves):** after installing, the server asks Lokal's owner for access by itself, under the venue's name. Once the owner approves it, a tournament on the server is live for everyone (a link and a QR code on the TV), and `turnirdarts.rs` on a phone at the venue offers "Open on the server" by itself. Nothing to type. If the venue doesn't want this: `CLOUD=ne` in `/etc/lokal/lokal.env`.
 
@@ -126,7 +126,7 @@ Board numbers must be the same everywhere: in the add-on, on the TV and in the t
 - **During a tournament:** each board (FREE / COME TO THE BOARD / PLAYING / CONFIRM THE FINISH / INTERRUPTED), points and darts live, groups or bracket, who is next ("Next up") and the latest results.
 - **The end:** the podium, until the organiser makes a new tournament or takes it off the TV.
 
-**Calls:** when a match gets a board, the TV chimes and says e.g. "Stefan versus Nikola, to board two." Without an Azure key it uses the TV's own voice (the TV needs a voice for the venue's language, in its text-to-speech settings). For a nicer voice put an `AZURE_SPEECH_KEY` in the server's settings (chapter 3); the male or female voice you choose speaks the venue's language.
+**Calls:** when a match gets a board, the TV chimes and says e.g. "Stefan versus Nikola, to board two." It speaks with the TV's own voice, in the venue's language. The voice is changed in the TV's settings: *Settings → Device Preferences → Accessibility → Text-to-speech output* (a little different on some TVs). There you find the engine (e.g. Google), the **speech rate**, the **pitch**, and the download of a voice for the language. Without a voice for the venue's language the TV doesn't call out loud.
 
 ---
 
@@ -321,7 +321,7 @@ sudo systemctl start lokal-update
 - When it loses the connection, the TV looks for the server again after 10 seconds. **Change server** (top right) goes back to searching.
 
 **The TV doesn't call the players out loud**
-- Without an Azure key the TV uses its own voice, and it needs one for the venue's language. Install it in the TV's text-to-speech settings, or put an `AZURE_SPEECH_KEY` in the server's settings.
+- The TV has no voice for the venue's language: in the TV's settings, *Accessibility → Text-to-speech output*, download one, then turn the TV's sound up (chapter 5).
 
 **The names aren't seated in the lobby / the lobby doesn't open**
 - The add-on's status (`about:addons` → *Lokal Autodarts most* → *Options*):
