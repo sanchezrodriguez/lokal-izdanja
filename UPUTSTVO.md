@@ -211,6 +211,7 @@ Istovremeno postoji samo jedan turnir. Dok je turnir u toku, nov se ne može nap
 **Pre početka:** server i mini PC-jevi upaljeni, na svakom mini PC-u Firefox sa play.autodarts.com, TV na **Lokal TV**.
 
 1. **Poziv.** Kad se tabla oslobodi, uzima prvi meč iz reda čiji igrači nisu na drugoj tabli. TV prikaže **DOĐITE NA TABLU** i najavi igrače. Ako su svi sledeći igrači još negde u igri, tabla čeka („Čeka igrače sa drugih tabli“). Lista **Na redu** pokazuje ko sledi, da se igrači spreme.
+   U turniru sa grupama svaka grupa igra samo na svojim tablama (sam ih rasporedi, ravnomerno; menja se u **Više podešavanja → Table grupa**), a eliminacija ide na prvu slobodnu tablu. Dok traju grupe, na svakoj tabli piše **Sledeći: …**, a TV posle poziva najavi „Sledeći na tabli jedan: …, pripremite se.“
 2. **Lobi.** Na mini PC-u te table lobi se otvori sam, sa igrom i legovima za tu fazu, imena su upisana. Igrači pritisnu **Start**.
 3. **Igra.** TV pokazuje **U IGRI**, poene, legove i strelice uživo.
 4. **Kraj meča.** Kad Autodarts pročita pobedničku strelicu, TV piše **POTVRDITE KRAJ**: rezultat čeka da igrači pritisnu **Finish**. Tako se pogrešno pročitana strelica još može ispraviti u Autodartsu.
