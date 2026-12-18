@@ -210,6 +210,7 @@ There is only one tournament at a time. While one is running a new one can't be 
 **Before the start:** the server and the mini PCs on, Firefox with play.autodarts.com on every mini PC, the TV on **Lokal TV**.
 
 1. **The call.** When a board frees up, it takes the first match in line whose players aren't on another board. The TV shows **COME TO THE BOARD** and calls the players. If all the next players are still playing somewhere, the board waits ("Waiting for players from other boards"). The **Next up** list shows who follows, so the players get ready.
+   In a tournament with groups, each group plays only on its own boards (shared out evenly by themselves; changed in **More settings → The groups' boards**), and the knockout goes to the first free board. While the groups play, each board shows **Next: …**, and after a call the TV says "Next on board one: …, get ready."
 2. **The lobby.** On that board's mini PC the lobby opens by itself, with the game and the legs for that stage and the names seated. The players press **Start**.
 3. **The game.** The TV shows **PLAYING**, the points, legs and darts live.
 4. **The end of the match.** When Autodarts reads the winning dart, the TV shows **CONFIRM THE FINISH**: the result waits for the players to press **Finish**. That way a misread dart can still be corrected in Autodarts.
