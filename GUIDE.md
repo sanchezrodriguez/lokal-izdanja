@@ -169,7 +169,7 @@ A tournament on the server is **run from one device only**: the first one that c
 
 ## 7. Making a tournament
 
-In the organiser's app, the **New tournament** screen. At the top is only what changes every time: **name**, **players** and **format**. Everything else (the format's details, legs, boards, game, draw) is below, folded under **More settings**: one line under that title says what is chosen (e.g. "2 groups · 2 go on from each · first to 2 / 3 / 3 legs · 501 DO · boards 1–3"), and a tap opens it. If the line is red, no board is chosen.
+In the organiser's app, the **New tournament** screen. At the top is only what changes every time: **name**, **players** and **format**. Right under the format are its stages (how many groups, who goes on). Everything else (legs, boards, game, draw) is folded under **More settings**: one line under that title says what is chosen (e.g. "first to 2 / 3 / 3 · 501 DO · boards 1–3"), and a tap opens it. If the line is red, no board is chosen.
 
 **The last tournament is remembered:** the form starts with the settings of the tournament last made on that phone or computer (format, legs, game, draw), without the name and the players. For an ordinary Friday tournament it's enough to type the name, tap the players and **Make tournament**.
 
@@ -178,18 +178,22 @@ In the organiser's app, the **New tournament** screen. At the top is only what c
    - **Singles** or **Pairs**.
    - **Regular players:** tap who plays tonight (*Show all* for the whole list; *Edit* → a tap takes a name off the list).
    - **New players:** type them in the box, one name per line. Each gets a tick below: ticked, it's remembered among the regulars; unticked, it plays only this tournament.
-   - **Pairs:** with **Random pairs** the app pairs the chosen players itself. Without it, tap two players to make a pair, and type new pairs as `Ana & Boki` (one pair per line). A pair plays as one player, with shared points.
-3. **Format:** tap one of four. Its settings are under **More settings** → *Groups, knockout and legs*:
+   - **Pairs:** two choices.
+     - **The app draws the pairs:** choose and type the players, the app pairs them at random. **Seeds:** tap the strongest; seeds don't play together, each gets a partner who isn't one (with more seeds than pairs, the extra ones play together).
+     - **I make the pairs:** two in a row make a pair: tap two regulars, or type names one under another (first and second are a pair, third and fourth…); `Ana & Boki` on one line works too. The **Pairs** list shows right below, and whoever is left without a partner is in red.
+     A pair plays as one player, with shared points.
+3. **Format:** tap one of three. Its settings are right under it:
    | Format | Settings |
    |---|---|
-   | **Groups, then knockout** | number of groups, how many go on from each group, match for third place |
-   | **Round robin** | how many go on to the knockout (0: the table is the final standing) |
+   | **Groups** | **number of groups** (1 = one group, everyone plays everyone), **how many go on** from each group (with one group: in all to the knockout; **0 = only the table, no knockout**), match for third place. One group sends the best 4 to the knockout unless changed; 0 is chosen each time, never kept from the last tournament |
    | **Knockout** | match for third place |
    | **Double elimination** | a deciding match in the grand final (if the losers' bracket winner wins the grand final) |
 
-   **Legs** (how many legs win the match), by stage: groups / table matches, knockout or winners' bracket, **losers' bracket**, final or grand final. It also shows by each match ("first to 3") and above each round of the bracket. Above them are two ways to say it: **First to N** ("first to 3") or **Best of N** ("best of 5"); it's the same match (whoever wins 3 first), only written as the venue is used to. Autodarts plays it the same.
+   **Legs** (under **More settings**; how many legs win the match), by stage: groups / table matches, knockout or winners' bracket, **losers' bracket**, final or grand final. It also shows by each match ("first to 3") and above each round of the bracket. Above them are two ways to say it: **First to N** ("first to 3") or **Best of N** ("best of 5"); it's the same match (whoever wins 3 first), only written as the venue is used to. Autodarts plays it the same.
    Points 4–6 are under **More settings** too.
 4. **Boards for the tournament:** which boards take part (those with a running mini PC are already chosen). **Final on board:** *Any* or a given board (e.g. the one by the TV). The final then waits for that board.
+   - **Schedule:** *First free board* (the default, the shortest evening: a board takes the next match whose players are free at once, everyone plays their rounds in order) or *Round by round* (the next round starts only once the whole round before is over; the TV says "Round two"). Round by round costs nothing with as many boards as a round has matches (e.g. 6 players on 3 boards); with fewer boards the evening is noticeably longer.
+   - **Each group on its own boards** (several groups, several boards): on, a group plays on its own boards only and the TV says who is next; off, groups play on any free board.
 5. **Autodarts lobby** (with a server only)
    - **Lokal opens the lobby** on: at the called board the lobby opens by itself with the chosen game: **301 / 501 / 701** (Double out, Double in) or **Cricket** (Cut throat), and **Bull-off**.
    - Off: the lobby is opened by hand in Autodarts (the names are still seated by themselves), or the game is played without Autodarts (chapter 9).
@@ -210,6 +214,8 @@ There is only one tournament at a time. While one is running a new one can't be 
 **Before the start:** the server and the mini PCs on, Firefox with play.autodarts.com on every mini PC, the TV on **Lokal TV**.
 
 1. **The call.** When a board frees up, it takes the first match in line whose players aren't on another board. The TV shows **COME TO THE BOARD** and calls the players. If all the next players are still playing somewhere, the board waits ("Waiting for players from other boards"). The **Next up** list shows who follows, so the players get ready.
+   In a group each team plays its matches round by round: a board doesn't skip a round, so no match is left uncalled (a match sent back with **Postpone** goes to the end and holds nobody up).
+   A tournament made with "0 = only the table" can still get a knockout: in the organiser's app **Go on to a knockout** (how many of the best, then **Make the knockout**); they play by their places, 1st v 4th, 2nd v 3rd.
    In a tournament with groups, each group plays only on its own boards (shared out evenly by themselves; changed in **More settings → The groups' boards**), and the knockout goes to the first free board. While the groups play, each board shows **Next: …**, and after a call the TV says "Next on board one: …, get ready."
 2. **The lobby.** On that board's mini PC the lobby opens by itself, with the game and the legs for that stage and the names seated. The players press **Start**.
 3. **The game.** The TV shows **PLAYING**, the points, legs and darts live.
@@ -220,7 +226,10 @@ There is only one tournament at a time. While one is running a new one can't be 
 | Situation | What you do |
 |---|---|
 | Autodarts or the add-on doesn't work | tap the match → enter the legs → **Save** |
-| A player isn't there | tap the called match → **Postpone** (it goes to the end of the line) |
+| A player isn't there | with Autodarts the TV repeats the call by itself after 3 minutes ("Again: …"); if they still aren't there, tap the called match → **Postpone** (it goes to the end of the line) |
+| A board broke down or is taken | on the board's card **Pause the board**: its match goes back to the front of the line, and the board gets nothing until you tap **Switch the board on** (the TV says PAUSED) |
+| A match should go to another board | tap the match → **Move to board** and the number of a free board |
+| A player or pair leaves | tap any of their matches → **Leaves the tournament** → the name → **Yes, leaves**: every match they still have goes to the opponents (the most legs for them, 0 for whoever left). It can't be undone. |
 | A wrong result | tap the finished match → correct the legs (while those players' next match hasn't started) |
 | The match was aborted or deleted in Autodarts | after 15 s the match is **INTERRUPTED** (TV and app): **Enter result** or **Call again** (a new lobby at the same board) |
 | The whole tournament must stop | **Stop tournament** |
@@ -370,7 +379,7 @@ sudo systemctl start lokal-server
 
 About 20 minutes, best while the venue is closed.
 
-1. **The connection:** the organiser signs in with the PIN → the "New tournament" screen. The TV has a turquoise dot in the corner (live).
+1. **The connection:** the organiser signs in with the PIN → the "New tournament" screen. The TV has a green dot in the corner (live).
 2. **The tournament:** 4 made-up names, *Groups, then knockout*, all boards, 501, groups first to 1 leg → **Make tournament** → check the groups → **Start tournament**.
    You expect: the boards get matches, the TV says "COME TO THE BOARD" and calls the players.
 3. **Autodarts:** at the called board the lobby opens by itself with the names → Start → play (entering points by hand is fine) → after the winning dart the TV says CONFIRM THE FINISH → **Finish**.
