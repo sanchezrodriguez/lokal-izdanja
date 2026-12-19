@@ -215,6 +215,7 @@ There is only one tournament at a time. While one is running a new one can't be 
 
 1. **The call.** When a board frees up, it takes the first match in line whose players aren't on another board. The TV shows **COME TO THE BOARD** and calls the players. If all the next players are still playing somewhere, the board waits ("Waiting for players from other boards"). The **Next up** list shows who follows, so the players get ready.
    In a group each team plays its matches round by round: a board doesn't skip a round, so no match is left uncalled (a match sent back with **Postpone** goes to the end and holds nobody up).
+   **Places in a group:** points (2 a win), then leg difference, then legs won. Teams level on all three are split by their score among themselves: wins in the matches between them, then leg difference and legs won in those matches. Still level, the order they were entered in (no bull-off).
    A tournament made with "0 = only the table" can still get a knockout: in the organiser's app **Go on to a knockout** (how many of the best, then **Make the knockout**); they play by their places, 1st v 4th, 2nd v 3rd.
    In a tournament with groups, each group plays only on its own boards (shared out evenly by themselves; changed in **More settings → The groups' boards**), and the knockout goes to the first free board. While the groups play, each board shows **Next: …**, and after a call the TV says "Next on board one: …, get ready."
 2. **The lobby.** On that board's mini PC the lobby opens by itself, with the game and the legs for that stage and the names seated. The players press **Start**.
@@ -346,7 +347,8 @@ sudo systemctl start lokal-update
 
 **A match is going, but the TV shows no points / the result isn't entered**
 - The lobby was opened before the call or at another board: the server deliberately accepts only a match made after the call, at the board of the call. Make a new lobby.
-- The result can always be entered by hand: tap the match and enter the legs.
+- The result can always be entered by hand: tap the match and tap a ready result (e.g. **Ana 2 : 1**), or type the legs.
+- On a laptop without the mouse: type the **board's number** (its match opens), then the result **2 1** and **Enter**. Esc closes.
 
 **Firefox won't install the add-on ("not compatible")**
 - Firefox is older than 140: update Firefox.
@@ -384,7 +386,7 @@ About 20 minutes, best while the venue is closed.
    You expect: the boards get matches, the TV says "COME TO THE BOARD" and calls the players.
 3. **Autodarts:** at the called board the lobby opens by itself with the names → Start → play (entering points by hand is fine) → after the winning dart the TV says CONFIRM THE FINISH → **Finish**.
    You expect: the result in the group on the TV and in the app, and the board gets the next match.
-4. **A result by hand:** tap a called match → enter 1 : 0 → Save. The board gets the next match.
+4. **A result by hand:** tap a called match → tap **1 : 0** under the winner's name (saved at once). On a laptop the same: the board's number, then 1 0 and Enter. The board gets the next match.
 5. **Postpone:** tap a called match → Postpone. The match goes to the end of the line.
 6. **An interrupted match:** abort a running match in Autodarts. After 15 s the match is INTERRUPTED → **Call again** → a new lobby opens.
 7. **Power:** in the middle of the tournament switch the server off and on. The tournament is there, with the same results.
