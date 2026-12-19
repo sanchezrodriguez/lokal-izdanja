@@ -273,6 +273,16 @@ As in chapters 7 and 8, without the Autodarts section: make the tournament, star
 ### Live for players and the public
 Under the tournament's title is a card **📡 Live for players and the public** with a link (e.g. `turnirdarts.rs/g/krj2zpxh`). Tap **Send link** (Viber, WhatsApp…) or **QR code** and let them scan it. Whoever opens the link sees the same as a venue's TV: the boards, groups or bracket, who is next and the latest results, and it refreshes by itself. They don't need to sign in. Opened on a TV with a browser, it's the venue's TV screen even without a server. Every tournament being played is also listed at `turnirdarts.rs/turniri`.
 
+### The venue in the cloud (a venue account)
+A venue without a server can have its own account: Lokal's owner makes it and sends the link (`turnirdarts.rs/d/…`). Open it on the device you run tournaments from: the device joins the venue (and keeps its code, if it had one). At the top right is **🏠 Venue**:
+1. First **set the venue's PIN** (4 to 8 digits). It's asked for every change to the venue and its devices.
+2. **Venue**: the name, the number of boards, the language of the TV and the calls.
+3. **Devices → Add a phone, tablet or laptop**: type a name, **Make a link**, then open it on that device or scan the QR code (once, within 7 days). **Delete** takes a device off the venue.
+4. **Pair a TV**: on the TV open Lokal TV; while it looks for a server it shows a six-digit code. Type it here and tap **Pair**. In a few seconds the TV shows the tournament from this device, and when there is none too.
+
+### The TV window from a laptop
+A TV on the laptop's HDMI cable (an extended display), without the TV app and without a server: under the live card is **📺 TV window**. Tap **Open the TV window**, drag the new window to the TV and click inside: it goes full screen, shows the boards, the table or bracket and "Next up" like a venue's TV, and says the calls (a chime, then "Ana versus Ema, to board two.") in the computer's voice. The screen stays on while the window is open. It follows every change from the organiser's window at once, even offline. For a Serbian voice, add a Serbian or Croatian voice in Windows settings (Time & language → Speech); without one the default voice reads.
+
 The tournament goes online after every change, whenever the device has the internet (without it everything keeps working, and it's sent later). Every tournament has its own link. Only the tournament is sent, not your list of regular players. A tournament that doesn't change for a month disappears from its link.
 
 ### Important
