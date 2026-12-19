@@ -216,6 +216,7 @@ Istovremeno postoji samo jedan turnir. Dok je turnir u toku, nov se ne može nap
 
 1. **Poziv.** Kad se tabla oslobodi, uzima prvi meč iz reda čiji igrači nisu na drugoj tabli. TV prikaže **DOĐITE NA TABLU** i najavi igrače. Ako su svi sledeći igrači još negde u igri, tabla čeka („Čeka igrače sa drugih tabli“). Lista **Na redu** pokazuje ko sledi, da se igrači spreme.
    U grupi svaka ekipa igra svoje mečeve redom po kolima: tabla ne preskače kolo, pa ni jedan meč ne ostane neprozvan (meč dugmetom **Odloži** ide na kraj i nikoga ne zadržava).
+   **Plasman u grupi:** bodovi (2 za pobedu), pa razlika u legovima, pa osvojeni legovi. Ekipe jednake u sva tri deli međusobni skor: pobede u mečevima između njih, pa razlika i osvojeni legovi u tim mečevima. Ako su i tu jednake, ostaje redosled unosa (nema bull-offa).
    Turnir napravljen sa „0 = samo tabela“ može ipak da dobije eliminaciju: u aplikaciji organizatora **Nastavi eliminacijom** (koliko najboljih, pa **Napravi eliminaciju**); igraju se po plasmanu, 1. protiv 4., 2. protiv 3.
    U turniru sa grupama svaka grupa igra samo na svojim tablama (sam ih rasporedi, ravnomerno; menja se u **Više podešavanja → Table grupa**), a eliminacija ide na prvu slobodnu tablu. Dok traju grupe, na svakoj tabli piše **Sledeći: …**, a TV posle poziva najavi „Sledeći na tabli jedan: …, pripremite se.“
 2. **Lobi.** Na mini PC-u te table lobi se otvori sam, sa igrom i legovima za tu fazu, imena su upisana. Igrači pritisnu **Start**.
@@ -347,7 +348,8 @@ sudo systemctl start lokal-update
 
 **Meč ide, a TV ne pokazuje poene / rezultat se ne upisuje**
 - Lobi je otvoren pre poziva ili na drugoj tabli: server namerno prihvata samo meč napravljen posle poziva, na tabli poziva. Napravi nov lobi.
-- Rezultat uvek može ručno: tapni meč i upiši legove.
+- Rezultat uvek može ručno: tapni meč i dodirni gotov rezultat (npr. **Ana 2 : 1**), ili upiši legove.
+- Na laptopu bez miša: otkucaj **broj table** (otvori se njen meč), pa rezultat **2 1** i **Enter**. Esc zatvara.
 
 **Firefox neće da instalira dodatak („not compatible“)**
 - Firefox je stariji od 140: ažuriraj Firefox.
@@ -385,7 +387,7 @@ Oko 20 minuta, najbolje dok je lokal zatvoren.
    Očekuješ: table dobiju mečeve, TV kaže „DOĐITE NA TABLU“ i najavi igrače.
 3. **Autodarts:** na pozvanoj tabli lobi se otvori sam sa imenima → Start → odigraj (može ručni unos poena) → posle pobedničke strelice TV piše POTVRDITE KRAJ → **Finish**.
    Očekuješ: rezultat u grupi na TV-u i u aplikaciji, na tablu ide sledeći meč.
-4. **Ručni rezultat:** tapni pozvan meč → upiši 1 : 0 → Sačuvaj. Tabla dobija sledeći meč.
+4. **Ručni rezultat:** tapni pozvan meč → dodirni **1 : 0** pod imenom pobednika (upisuje se odmah). Na laptopu isto: broj table, pa 1 0 i Enter. Tabla dobija sledeći meč.
 5. **Odloži:** tapni pozvan meč → Odloži. Meč ide na kraj reda.
 6. **Prekinut meč:** u Autodartsu prekini (Abort) meč u toku. Posle 15 s meč je PREKINUT → **Pozovi ponovo** → otvori se nov lobi.
 7. **Struja:** usred turnira ugasi i upali server. Turnir je tu, sa istim rezultatima.
