@@ -170,7 +170,7 @@ Turnir (i ligaški meč) na serveru **vodi samo jedan uređaj**: onaj koji prvi 
 
 ## 7. Pravljenje turnira
 
-U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja svaki put: **naziv**, **igrači** i **format**. Sve ostalo (detalji formata, legovi, table, igra, žreb) je ispod, sklopljeno u **Više podešavanja**: jedan red ispod tog naslova kaže šta je izabrano (npr. „Grupe 2 · dalje po 2 · do 2 / 3 / 3 lega · 501 DO · table 1–3“), a dodir ga otvara. Ako je red crven, nijedna tabla nije izabrana.
+U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja svaki put: **naziv**, **igrači** i **format**. Odmah ispod formata su i njegove faze (koliko grupa, ko ide dalje). Sve ostalo (legovi, table, igra, žreb) je sklopljeno u **Više podešavanja**: jedan red ispod tog naslova kaže šta je izabrano (npr. „do 2 / 3 / 3 lega · 501 DO · table 1–3“), a dodir ga otvara. Ako je red crven, nijedna tabla nije izabrana.
 
 **Pamti se poslednji turnir:** forma počinje sa podešavanjima turnira koji je poslednji napravljen na tom telefonu ili računaru (format, legovi, igra, žreb), bez naziva i igrača. Za običan turnirski petak dovoljno je upisati naziv, dodirnuti igrače i **Napravi turnir**.
 
@@ -179,18 +179,22 @@ U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja
    - **Pojedinačno** ili **Parovi**.
    - **Stalni igrači:** dodirni ko igra večeras (*Prikaži sve* za ceo spisak; *Uredi* → dodir sklanja ime sa spiska).
    - **Novi igrači:** upiši u polje, jedno ime u redu. Ispod svaki ima kvačicu: štikliran se pamti među stalnima, bez kvačice igra samo ovaj turnir.
-   - **Parovi:** sa **Nasumični parovi** aplikacija sama spaja izabrane igrače. Bez toga dodirni dva igrača da napraviš par, a nove parove upiši kao `Ana & Boki` (jedan par u redu). Par igra kao jedan igrač, sa zajedničkim poenima.
-3. **Format:** dodir na jedan od četiri. Njegova podešavanja su u **Više podešavanja** → *Grupe, eliminacija i legovi*:
+   - **Parovi:** dva izbora.
+     - **Parove izvlači aplikacija:** izaberi i upiši igrače, aplikacija ih spaja nasumično. **Nosioci:** dodirni najjače; nosioci ne igraju zajedno, svaki dobija partnera koji nije nosilac (ako je nosilaca više nego parova, višak igra zajedno).
+     - **Parove pravim sam:** po dva redom čine par: dodirni dva stalna igrača, ili upiši imena jedno ispod drugog (prvi i drugi su par, treći i četvrti…); može i `Ana & Boki` u jednom redu. Ispod se odmah vidi spisak **Parovi**, a ko je ostao bez partnera piše crveno.
+     Par igra kao jedan igrač, sa zajedničkim poenima.
+3. **Format:** dodir na jedan od tri. Njegova podešavanja su odmah ispod:
    | Format | Podešavanja |
    |---|---|
-   | **Grupe pa eliminacija** | broj grupa, koliko ide dalje iz svake grupe, meč za treće mesto |
-   | **Svako sa svakim** | koliko ide dalje u eliminaciju (0: tabela je konačan plasman) |
+   | **Grupe** | **broj grupa** (1 = jedna grupa, svako sa svakim), **koliko ide dalje** iz svake grupe (sa jednom grupom: ukupno u eliminaciju; **0 = samo tabela, bez eliminacije**), meč za treće mesto. Jedna grupa podrazumevano šalje 4 najbolja u eliminaciju; 0 se bira svaki put, ne pamti se od prošlog turnira |
    | **Eliminacija** | meč za treće mesto |
    | **Dupla eliminacija** | odlučujući meč u velikom finalu (ako pobednik gubitničke grane dobije veliko finale) |
 
-   **Legovi** (na koliko dobijenih legova se igra), po fazi: grupe / mečevi u tabeli, eliminacija ili pobednička grana, **gubitnička grana**, finale ili veliko finale. Vidi se i uz svaki meč („do 3 lega“) i iznad svakog kola u kosturu. Iznad su dva načina da se to kaže: **Do N legova** („do 3 lega“) ili **Najbolje od N** („najbolje od 5“); to je isti meč (ko prvi dobije 3), samo piše kako je u lokalu navika. Autodarts ga igra isto.
+   **Legovi** (u **Više podešavanja**; na koliko dobijenih legova se igra), po fazi: grupe / mečevi u tabeli, eliminacija ili pobednička grana, **gubitnička grana**, finale ili veliko finale. Vidi se i uz svaki meč („do 3 lega“) i iznad svakog kola u kosturu. Iznad su dva načina da se to kaže: **Do N legova** („do 3 lega“) ili **Najbolje od N** („najbolje od 5“); to je isti meč (ko prvi dobije 3), samo piše kako je u lokalu navika. Autodarts ga igra isto.
    Tačke 4–6 su takođe u **Više podešavanja**.
 4. **Table za turnir:** koje table učestvuju (one sa upaljenim mini PC-jem su već izabrane). **Finale na tabli:** *Bilo kojoj* ili određena tabla (npr. ona kod TV-a). Finale tada čeka tu tablu.
+   - **Raspored:** *Prva slobodna tabla* (podrazumevano, najkraće veče: tabla odmah uzima sledeći meč čiji su igrači slobodni, svako igra svoja kola redom) ili *Kolo po kolo* (sledeće kolo počinje tek kad se celo prethodno završi; TV najavi „Kolo dva“). Kolo po kolo ništa ne košta kad ima onoliko tabli koliko je mečeva u kolu (npr. 6 igrača na 3 table); sa manje tabli veče traje primetno duže.
+   - **Svaka grupa na svojoj tabli** (više grupa, više tabli): uključeno, grupa igra samo na svojim tablama i TV najavljuje ko je sledeći; isključeno, grupe igraju na bilo kojoj slobodnoj tabli.
 5. **Autodarts lobi** (samo sa serverom)
    - **Lokal sam otvara lobi** uključeno: na pozvanoj tabli lobi se otvori sam sa izabranom igrom: **301 / 501 / 701** (Double out, Double in) ili **Cricket** (Cut throat), i **Bull-off**.
    - Isključeno: lobi se otvara ručno u Autodartsu (imena se i dalje upisuju sama), ili se igra bez Autodartsa (poglavlje 9).
@@ -211,6 +215,8 @@ Istovremeno postoji samo jedan turnir. Dok je turnir u toku, nov se ne može nap
 **Pre početka:** server i mini PC-jevi upaljeni, na svakom mini PC-u Firefox sa play.autodarts.com, TV na **Lokal TV**.
 
 1. **Poziv.** Kad se tabla oslobodi, uzima prvi meč iz reda čiji igrači nisu na drugoj tabli. TV prikaže **DOĐITE NA TABLU** i najavi igrače. Ako su svi sledeći igrači još negde u igri, tabla čeka („Čeka igrače sa drugih tabli“). Lista **Na redu** pokazuje ko sledi, da se igrači spreme.
+   U grupi svaka ekipa igra svoje mečeve redom po kolima: tabla ne preskače kolo, pa ni jedan meč ne ostane neprozvan (meč dugmetom **Odloži** ide na kraj i nikoga ne zadržava).
+   Turnir napravljen sa „0 = samo tabela“ može ipak da dobije eliminaciju: u aplikaciji organizatora **Nastavi eliminacijom** (koliko najboljih, pa **Napravi eliminaciju**); igraju se po plasmanu, 1. protiv 4., 2. protiv 3.
    U turniru sa grupama svaka grupa igra samo na svojim tablama (sam ih rasporedi, ravnomerno; menja se u **Više podešavanja → Table grupa**), a eliminacija ide na prvu slobodnu tablu. Dok traju grupe, na svakoj tabli piše **Sledeći: …**, a TV posle poziva najavi „Sledeći na tabli jedan: …, pripremite se.“
 2. **Lobi.** Na mini PC-u te table lobi se otvori sam, sa igrom i legovima za tu fazu, imena su upisana. Igrači pritisnu **Start**.
 3. **Igra.** TV pokazuje **U IGRI**, poene, legove i strelice uživo.
@@ -221,7 +227,10 @@ Istovremeno postoji samo jedan turnir. Dok je turnir u toku, nov se ne može nap
 | Situacija | Šta uradiš |
 |---|---|
 | Autodarts ili dodatak ne radi | tapni meč → upiši legove → **Sačuvaj** |
-| Igrača nema | tapni pozvan meč → **Odloži** (ide na kraj reda) |
+| Igrača nema | sa Autodartsom TV posle 3 minuta sam ponovi poziv („Ponovo: …“); ako ga i dalje nema, tapni pozvan meč → **Odloži** (ide na kraj reda) |
+| Tabla se pokvarila ili je zauzeta | na kartici table **Pauziraj tablu**: njen meč se vraća na početak reda, a tabla ne dobija ništa dok ne tapneš **Uključi tablu** (TV piše PAUZA) |
+| Meč treba na drugu tablu | tapni meč → **Premesti na tablu** i broj slobodne table |
+| Igrač ili par odustaje | tapni bilo koji njegov meč → **Odustaje od turnira** → ime → **Da, odustaje**: svi mečevi koje još ima idu protivnicima (najviše legova za njih, 0 za onog ko je otišao). Ne može da se vrati. |
 | Pogrešan rezultat | tapni završen meč → ispravi legove (dok sledeći meč tih igrača nije počeo) |
 | Meč prekinut ili obrisan u Autodartsu | posle 15 s meč je **PREKINUT** (TV i aplikacija): **Upiši rezultat** ili **Pozovi ponovo** (nov lobi na istoj tabli) |
 | Treba prekinuti ceo turnir | **Prekini turnir** |
@@ -371,7 +380,7 @@ sudo systemctl start lokal-server
 
 Oko 20 minuta, najbolje dok je lokal zatvoren.
 
-1. **Veza:** organizator uđe sa PIN-om → ekran „Novi turnir“. TV u uglu ima tirkiznu tačku (uživo).
+1. **Veza:** organizator uđe sa PIN-om → ekran „Novi turnir“. TV u uglu ima zelenu tačku (uživo).
 2. **Turnir:** 4 izmišljena imena, *Grupe pa eliminacija*, sve table, 501, grupe do 1 lega → **Napravi turnir** → proveri grupe → **Pokreni turnir**.
    Očekuješ: table dobiju mečeve, TV kaže „DOĐITE NA TABLU“ i najavi igrače.
 3. **Autodarts:** na pozvanoj tabli lobi se otvori sam sa imenima → Start → odigraj (može ručni unos poena) → posle pobedničke strelice TV piše POTVRDITE KRAJ → **Finish**.
