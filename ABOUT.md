@@ -12,7 +12,7 @@ Everything at one address: **turnirdarts.rs** (the tournament, installation, gui
 
 ### 📱 A tournament on a phone
 - Made in a couple of minutes: the players' (or pairs') names, format, number of legs, boards. Regular players are remembered and picked with a tap.
-- **Formats**: groups then knockout, round robin, knockout, double elimination (winners' and losers' brackets, grand final). A match for third place, a random draw or seeds, singles or pairs (and random pairs).
+- **Formats**: groups (one group is a round robin, with a knockout after or the table only), knockout, double elimination (winners' and losers' brackets, grand final). A match for third place, a random draw or seeds, singles or pairs (and random pairs).
 - **Game and legs**: 301 / 501 / 701 (double in/out) or cricket; the legs set separately for groups, knockout, losers' bracket and final.
 - Works on phones, tablets and laptops, in the browser, on the iPhone too. Nothing has to be installed, and it can be added to the home screen as an app.
 - In Serbian or English: every device chooses its own language, and the venue chooses the TV's.
