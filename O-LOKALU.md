@@ -12,7 +12,7 @@ Sve na jednoj adresi: **turnirdarts.rs** (turnir, instalacija, uputstva). U loka
 
 ### 📱 Turnir na telefonu
 - Pravi se za par minuta: imena igrača (ili parova), format, broj legova, table. Stalni igrači se pamte, pa se biraju dodirom.
-- **Formati**: grupe pa nokaut, svako sa svakim, nokaut, dupla eliminacija (gornji i donji kostur, veliko finale). Meč za treće mesto, nasumičan žreb ili nositelji, pojedinačno ili u parovima (i nasumični parovi).
+- **Formati**: grupe (jedna grupa je svako sa svakim, sa eliminacijom posle ili samo tabela), nokaut, dupla eliminacija (gornji i donji kostur, veliko finale). Meč za treće mesto, nasumičan žreb ili nositelji, pojedinačno ili u parovima (i nasumični parovi).
 - **Igra i legovi**: 301 / 501 / 701 (double in/out) ili kriket; broj legova posebno za grupe, nokaut, donji kostur i finale.
 - Radi na telefonu, tabletu i laptopu, u browseru, i na iPhone-u. Ništa ne mora da se instalira, a može da se doda na početni ekran kao aplikacija.
 - Zaštićeno PIN-om: turnir vodi samo organizator.
