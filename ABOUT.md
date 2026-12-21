@@ -20,7 +20,7 @@ Everything at one address: **turnirdarts.rs** (the tournament, installation, gui
 
 ### 🎯 The boards run themselves
 - When a board frees up, it takes the next match in line by itself, and only a match whose players aren't on another board.
-- In the groups, each group plays on its own board, and the TV says for each board who plays next, so the players get ready.
+- In the groups, each group plays on its own board, and the TV shows for each board who plays next, so the players get ready.
 - With **Autodarts**: the lobby opens by itself at the board, with the right game and legs and the names seated. Players just press Start.
 - The result, legs, average, 180s and highest checkout come in by themselves. A misread dart can be corrected in Autodarts before the result is entered.
 - A player isn't there? The match is postponed to the end of the line. A wrong result? Corrected with one tap.
