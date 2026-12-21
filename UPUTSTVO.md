@@ -279,7 +279,7 @@ Kad se turnir završi, ostaje u **arhivi** na `turnirdarts.rs/arhiva`: plasman, 
 Turnir ide na internet posle svake promene, kad god uređaj ima internet (bez njega sve radi i dalje, a šalje se kasnije). Svaki turnir ima svoj link. Šalje se samo turnir, ne i lista tvojih stalnih igrača. Turnir koji se mesec dana ne menja nestaje sa linka.
 
 ### Lokal u oblaku (nalog lokala)
-Lokal bez servera može da ima svoj nalog: vlasnik Lokala ga napravi i pošalje link (`turnirdarts.rs/d/…`). Otvori ga na uređaju kojim vodiš turnire: uređaj uđe u lokal (i zadrži svoj kod, ako ga je imao). Gore desno je **🏠 Lokal**:
+Svaki uređaj sa pristupnim kodom je ujedno i lokal: gore desno je **🏠 Lokal**, odmah, bez ičega posebnog. Tu se povezuje TV i dodaju drugi telefoni:
 1. Prvo **postavi PIN lokala** (4 do 8 cifara). Traži se za svaku promenu lokala i uređaja.
 2. **Lokal**: naziv, broj tabli, jezik TV-a i prozivki.
 3. **Uređaji → Dodaj telefon, tablet ili laptop**: upiši ime, **Napravi link**, pa ga otvori na tom uređaju ili skeniraj QR kod (važi jednom, 7 dana). **Obriši** skida uređaj iz lokala.
