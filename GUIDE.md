@@ -273,12 +273,16 @@ As in chapters 7 and 8, without the Autodarts section: make the tournament, star
 ### Live for players and the public
 Under the tournament's title is a card **📡 Live for players and the public** with a link (e.g. `turnirdarts.rs/g/krj2zpxh`). Tap **Send link** (Viber, WhatsApp…) or **QR code** and let them scan it. Whoever opens the link sees the same as a venue's TV: the boards, groups or bracket, who is next and the latest results, and it refreshes by itself. They don't need to sign in. Opened on a TV with a browser, it's the venue's TV screen even without a server. Every tournament being played is also listed at `turnirdarts.rs/turniri`.
 
+Once a tournament is over, it stays in the **archive** at `turnirdarts.rs/arhiva`: standings, groups, bracket and every match, the venue's season ranking (points: 1st 10, 2nd 7, 3rd–4th 5, 5th–8th 3, everyone else 1) and each player's numbers. Between tournaments and after the results, the TV shows the season ranking in turns. Type a player's name the same way every time: "Cobe" and "Čobe" are two players to the archive.
+
 ### The venue in the cloud (a venue account)
 A venue without a server can have its own account: Lokal's owner makes it and sends the link (`turnirdarts.rs/d/…`). Open it on the device you run tournaments from: the device joins the venue (and keeps its code, if it had one). At the top right is **🏠 Venue**:
 1. First **set the venue's PIN** (4 to 8 digits). It's asked for every change to the venue and its devices.
 2. **Venue**: the name, the number of boards, the language of the TV and the calls.
 3. **Devices → Add a phone, tablet or laptop**: type a name, **Make a link**, then open it on that device or scan the QR code (once, within 7 days). **Delete** takes a device off the venue.
-4. **Pair a TV**: on the TV open Lokal TV; while it looks for a server it shows a six-digit code. Type it here and tap **Pair**. In a few seconds the TV shows the tournament from this device, and when there is none too.
+4. **Pair a TV**: on the TV open Lokal TV; while it looks for a server it shows a six-digit code. A TV with only a browser (a smart TV, a TV stick with a browser): open `turnirdarts.rs/ekran`, it shows the same code; press OK on the remote for full screen and the calls. Type the code here and tap **Pair**. In a few seconds the TV shows the tournament from this device, and when there is none too; it stays paired after being turned off.
+
+The venue's number of boards holds for all its devices: the tournament form takes it by itself. Several phones of a venue: the TV shows the tournament of the phone that made it. Another phone doesn't take it off just by opening the app; only its new tournament goes to the TV. Without the internet the tournament goes on, and the TV and the live link catch up as soon as it's back.
 
 ### The TV window from a laptop
 A TV on the laptop's HDMI cable (an extended display), without the TV app and without a server: under the live card is **📺 TV window**. Tap **Open the TV window**, drag the new window to the TV and click inside: it goes full screen, shows the boards, the table or bracket and "Next up" like a venue's TV, and says the calls (a chime, then "Ana versus Ema, to board two.") in the computer's voice. The screen stays on while the window is open. It follows every change from the organiser's window at once, even offline. For a Serbian voice, add a Serbian or Croatian voice in Windows settings (Time & language → Speech); without one the default voice reads.
