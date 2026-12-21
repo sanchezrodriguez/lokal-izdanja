@@ -217,7 +217,7 @@ There is only one tournament at a time. While one is running a new one can't be 
    In a group each team plays its matches round by round: a board doesn't skip a round, so no match is left uncalled (a match sent back with **Postpone** goes to the end and holds nobody up).
    **Places in a group:** points (2 a win), then leg difference, then legs won. Teams level on all three are split by their score among themselves: wins in the matches between them, then leg difference and legs won in those matches. Still level where it decides who goes on (or who is first when nobody goes on), they **play it off**: after the group's last match Lokal calls a one-leg match on the group's board by itself. Two play one match; three or more play a knockout in entry order (the last entered first, the winners go on) until it is known who goes through. The knockout after the groups waits for it. Where it decides nothing, the order they were entered in stands (no bull-off).
    A tournament made with "0 = only the table" can still get a knockout: in the organiser's app **Go on to a knockout** (how many of the best, then **Make the knockout**); they play by their places, 1st v 4th, 2nd v 3rd.
-   In a tournament with groups, each group plays only on its own boards (shared out evenly by themselves; changed in **More settings → The groups' boards**), and the knockout goes to the first free board. While the groups play, each board shows **Next: …**, and after a call the TV says "Next on board one: …, get ready."
+   In a tournament with groups, each group plays only on its own boards (shared out evenly by themselves; changed in **More settings → The groups' boards**), and the knockout goes to the first free board. While the groups play, each board shows **Next: …**, so the players get ready. Out loud the TV says only a match called to a board, and only once.
 2. **The lobby.** On that board's mini PC the lobby opens by itself, with the game and the legs for that stage and the names seated. The players press **Start**.
 3. **The game.** The TV shows **PLAYING**, the points, legs and darts live.
 4. **The end of the match.** When Autodarts reads the winning dart, the TV shows **CONFIRM THE FINISH**: the result waits for the players to press **Finish**. That way a misread dart can still be corrected in Autodarts.
@@ -227,7 +227,7 @@ There is only one tournament at a time. While one is running a new one can't be 
 | Situation | What you do |
 |---|---|
 | Autodarts or the add-on doesn't work | tap the match → enter the legs → **Save** |
-| A player isn't there | with Autodarts the TV repeats the call by itself after 3 minutes ("Again: …"); if they still aren't there, tap the called match → **Postpone** (it goes to the end of the line) |
+| A player isn't there | the TV says each call only once; if they aren't there, tap the called match → **Postpone** (it goes to the end of the line) |
 | A board broke down or is taken | on the board's card **Pause the board**: its match goes back to the front of the line, and the board gets nothing until you tap **Switch the board on** (the TV says PAUSED) |
 | A match should go to another board | tap the match → **Move to board** and the number of a free board |
 | A player or pair leaves | tap any of their matches → **Leaves the tournament** → the name → **Yes, leaves**: every match they still have goes to the opponents (the most legs for them, 0 for whoever left). It can't be undone. |
