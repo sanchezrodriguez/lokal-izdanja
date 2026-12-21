@@ -19,7 +19,7 @@ Sve na jednoj adresi: **turnirdarts.rs** (turnir, instalacija, uputstva). U loka
 
 ### 🎯 Table rade same
 - Kad se tabla oslobodi, sama uzima sledeći meč iz reda, i to samo meč čiji igrači nisu na drugoj tabli.
-- U grupama svaka grupa igra na svojoj tabli, a TV za svaku tablu najavi ko igra sledeći, da se igrači spreme.
+- U grupama svaka grupa igra na svojoj tabli, a na TV-u kod svake table piše ko igra sledeći, da se igrači spreme.
 - Sa **Autodartsom**: na tabli se sam otvori lobby sa pravom igrom i legovima i upisanim imenima. Igrači samo pritisnu Start.
 - Rezultat, legovi, prosek, 180-ice i najveći izlaz stižu sami. Pogrešno pročitana strelica može da se ispravi u Autodartsu pre nego što se rezultat upiše.
 - Igrača nema? Meč se odloži na kraj reda. Pogrešan rezultat? Ispravi se jednim dodirom.
