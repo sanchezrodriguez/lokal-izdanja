@@ -276,7 +276,7 @@ Under the tournament's title is a card **📡 Live for players and the public** 
 Once a tournament is over, it stays in the **archive** at `turnirdarts.rs/arhiva`: standings, groups, bracket and every match, the venue's season ranking (points: 1st 10, 2nd 7, 3rd–4th 5, 5th–8th 3, everyone else 1) and each player's numbers. Between tournaments and after the results, the TV shows the season ranking in turns. Type a player's name the same way every time: "Cobe" and "Čobe" are two players to the archive.
 
 ### The venue in the cloud (a venue account)
-A venue without a server can have its own account: Lokal's owner makes it and sends the link (`turnirdarts.rs/d/…`). Open it on the device you run tournaments from: the device joins the venue (and keeps its code, if it had one). At the top right is **🏠 Venue**:
+Every device with an access code is a venue too: at the top right is **🏠 Venue**, straight away, with nothing to set up. That's where you pair a TV and add other phones:
 1. First **set the venue's PIN** (4 to 8 digits). It's asked for every change to the venue and its devices.
 2. **Venue**: the name, the number of boards, the language of the TV and the calls.
 3. **Devices → Add a phone, tablet or laptop**: type a name, **Make a link**, then open it on that device or scan the QR code (once, within 7 days). **Delete** takes a device off the venue.
