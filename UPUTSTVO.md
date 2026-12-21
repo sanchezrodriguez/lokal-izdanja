@@ -274,6 +274,8 @@ Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš
 ### Uživo za igrače i publiku
 Ispod naslova turnira je kartica **📡 Uživo za igrače i publiku** sa linkom (npr. `turnirdarts.rs/g/krj2zpxh`). Dodirni **Pošalji link** (Viber, WhatsApp…) ili **QR kod** pa neka ga skeniraju. Ko otvori link vidi isto što i TV u lokalu: table, grupe ili kostur, ko je na redu i poslednje rezultate, i osvežava se samo. Ne treba im prijava. Otvoren na TV-u sa browserom, to je TV ekran lokala i bez servera.
 
+Kad se turnir završi, ostaje u **arhivi** na `turnirdarts.rs/arhiva`: plasman, grupe, kostur i svi mečevi, rang lista sezone lokala (bodovi: 1. mesto 10, 2. mesto 7, 3–4. mesto 5, 5–8. mesto 3, ostali 1) i statistika svakog igrača. TV između turnira i posle rezultata na smenu pokazuje rang listu sezone. Ime igrača upisuj uvek isto: „Cobe“ i „Čobe“ su za arhivu dva igrača.
+
 Turnir ide na internet posle svake promene, kad god uređaj ima internet (bez njega sve radi i dalje, a šalje se kasnije). Svaki turnir ima svoj link. Šalje se samo turnir, ne i lista tvojih stalnih igrača. Turnir koji se mesec dana ne menja nestaje sa linka.
 
 ### Lokal u oblaku (nalog lokala)
@@ -281,7 +283,9 @@ Lokal bez servera može da ima svoj nalog: vlasnik Lokala ga napravi i pošalje 
 1. Prvo **postavi PIN lokala** (4 do 8 cifara). Traži se za svaku promenu lokala i uređaja.
 2. **Lokal**: naziv, broj tabli, jezik TV-a i prozivki.
 3. **Uređaji → Dodaj telefon, tablet ili laptop**: upiši ime, **Napravi link**, pa ga otvori na tom uređaju ili skeniraj QR kod (važi jednom, 7 dana). **Obriši** skida uređaj iz lokala.
-4. **Poveži TV**: na TV-u otvori Lokal TV; dok traži server, pokazuje šestocifren kod. Upiši ga ovde i dodirni **Poveži**. TV za par sekundi prikazuje turnir sa ovog uređaja, i kad turnira nema.
+4. **Poveži TV**: na TV-u otvori Lokal TV; dok traži server, pokazuje šestocifren kod. TV koji ima samo browser (pametni TV, TV stick sa browserom): otvori `turnirdarts.rs/ekran`, pokazuje isti kod; pritisni OK na daljinskom za ceo ekran i prozivke. Upiši kod ovde i dodirni **Poveži**. TV za par sekundi prikazuje turnir sa ovog uređaja, i kad turnira nema, ostaje povezan i posle gašenja.
+
+Broj tabli lokala važi za sve njegove uređaje: forma turnira ih uzima sama. Više telefona lokala: TV prikazuje turnir telefona koji ga je napravio. Drugi telefon ga ne skida samim otvaranjem aplikacije; tek njegov novi turnir ide na TV. Bez interneta turnir se vodi dalje, a TV i link uživo stignu čim se internet vrati.
 
 ### TV prozor sa laptopa
 TV na HDMI kablu laptopa (proširen ekran), bez TV aplikacije i bez servera: ispod kartice uživo je **📺 TV prozor**. Dodirni **Otvori TV prozor**, prevuci novi prozor na TV i klikni u njega: ide na ceo ekran, prikazuje table, tabelu ili kostur i „Na redu“ kao TV u lokalu, i izgovara prozivke (zvono, pa „Ana i Ema, na tablu dva.“) glasom računara. Ekran se ne gasi dok je prozor otvoren. Prati svaku promenu iz prozora organizatora odmah, i bez interneta. Za srpski glas: u Windows podešavanjima (Vreme i jezik → Govor) dodaj srpski ili hrvatski glas; bez njega čita podrazumevani glas.
