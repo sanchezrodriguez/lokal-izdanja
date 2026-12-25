@@ -48,9 +48,9 @@ Everything at one address: **turnirdarts.rs** (the tournament, installation, gui
 |---|---|---|
 | **Full venue** | a small Linux computer as the server, Autodarts boards with a computer by each, an Android TV | come in by themselves |
 | **Venue without Autodarts** | server and Android TV | the organiser enters them with a tap |
-| **Phone only** | nothing: the site with an access code, works offline too | the organiser enters them |
+| **Phone only** | nothing: the site with an access code; the internet is needed to open it and for a new tournament, one being played goes on offline | the organiser enters them |
 
-Signing in to the site is once per device: the link you got (no typing), an access code, or a request for access approved with one tap.
+Signing in to the site is per device and lasts a month, then it is extended: the link you got (no typing), an access code, or a request for access approved with one tap.
 
 "Phone only" is for a tournament anywhere: away, at home, at an event. The whole tournament is on one device, with no server or TV, and the schedule and calls to the boards work the same.
 
