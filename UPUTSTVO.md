@@ -80,7 +80,7 @@ Server se od sada sam pokreće kad se računar upali i sam se ažurira (poglavlj
 
 (Ručno, u terminalu, i dalje može: `sudo nano /etc/lokal/lokal.env`, pa `sudo systemctl restart lokal-server`. Ono što je sačuvano u browseru važi preko tog fajla.)
 
-**Stalni igrači:** imena koja aplikacija nudi pri pravljenju turnira. Pune se sama (svaki novi igrač sa kvačicom se pamti), a početni spisak je u `/etc/lokal/players.txt`.
+**Stalni igrači:** imena koja aplikacija nudi pri pravljenju turnira. Pune se sama (novi igrači se pamte dok je uključeno *Zapamti nove igrače*), a početni spisak je u `/etc/lokal/players.txt`.
 
 ---
 
@@ -178,11 +178,11 @@ U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja
 1. **Naziv turnira**, npr. „Petak 501“.
 2. **Igrači**
    - **Pojedinačno** ili **Parovi**.
-   - **Stalni igrači:** dodirni ko igra večeras (*Prikaži sve* za ceo spisak; *Uredi* → dodir sklanja ime sa spiska).
-   - **Novi igrači:** upiši u polje, jedno ime u redu. Ispod svaki ima kvačicu: štikliran se pamti među stalnima, bez kvačice igra samo ovaj turnir.
+   - **Jedan spisak za sve:** stalne igrače dodirneš, nove upišeš, i svi su na istom spisku, jedno ime u redu. Ponovni dodir skida igrača (*Prikaži sve* za sve stalne; *Uredi* → dodir sklanja ime iz stalnih).
+   - **Zapamti nove igrače:** uključeno, novi se sledeći put samo dodirnu; isključeno, igraju samo ovaj turnir.
    - **Parovi:** dva izbora.
      - **Parove izvlači aplikacija:** izaberi i upiši igrače, aplikacija ih spaja nasumično. **Nosioci:** dodirni najjače; nosioci ne igraju zajedno, svaki dobija partnera koji nije nosilac (ako je nosilaca više nego parova, višak igra zajedno).
-     - **Parove pravim sam:** jedan red je jedan par, napisan kako hoćeš (`Ana - Boki`, `Ana i Boki`, `Ana & Boki`), pa ceo spisak parova može odjednom da se nalepi. Stalni igrači: dodirni dva, i oni su par; ispod se vidi spisak **Parovi**, a ko je ostao bez partnera piše crveno.
+     - **Parove pravim sam:** svaki par ima svoj red sa dva mesta, **igrač & partner**. Dodirni dva stalna igrača i oni su par (na dugmetu piše broj para), ili upiši ime: dok kucaš, nude se stalni igrači, a Enter prelazi na sledeće mesto. Stalni i novi mogu zajedno. Ko nema partnera, žut je. **✕** briše par. Ceo spisak parova možeš da nalepiš u prvo polje, jedan par u redu, napisan kako hoćeš (`Ana - Boki`, `Ana i Boki`, `Ana & Boki`).
      Par igra kao jedan igrač, sa zajedničkim poenima.
 3. **Format:** dodir na jedan od tri. Njegova podešavanja su odmah ispod:
    | Format | Podešavanja |
