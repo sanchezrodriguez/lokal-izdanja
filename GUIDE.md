@@ -46,7 +46,7 @@ Everything goes over the venue's Wi-Fi / network. The internet is needed only by
 |---|---|---|---|
 | **A. Full venue** | server, the add-on on the mini PCs, TV (recommended) | come in from Autodarts by themselves | the QR code on the TV or `lokal-server.local` |
 | **B. Venue without Autodarts** | server, TV (recommended) | the organiser enters them | same as A |
-| **C. One device only** | nothing, not even the internet after the first opening | the organiser enters them | `turnirdarts.rs` → **Web only** (the first time: a link with a code, a code, or a request for access) |
+| **C. One device only** | the internet to open it and for every new tournament | the organiser enters them | `turnirdarts.rs` → **Web only** (the first time: a link with a code, a code, or a request for access) |
 
 A and B are the same system: the only difference is one switch when making the tournament ("Lokal opens the lobby"). C is for a tournament anywhere (another venue, at home, an away event): the whole tournament is on one phone, tablet or laptop, with no TV.
 
@@ -62,6 +62,7 @@ A and B are the same system: the only difference is one switch when making the t
    ```
 2. Type the computer's password (nothing shows while you type; that's normal).
 3. The installation asks:
+   - **Access code**: you get it from Lokal's owner. Without it nothing is installed. One code works on one computer.
    - **Language** (`sr` or `en`): the language of the TV, its calls and the server's pages. It offers the computer's own.
    - **How many boards does the venue have?** e.g. `3`
    - **The organiser's PIN** (digits only). It lets you into the organiser's app. Remember it.
@@ -73,9 +74,9 @@ From now on the server starts by itself when the computer is switched on, and up
 
 **For the router:** if you can, reserve an IP address for the server in the router (DHCP reservation). It isn't required: `lokal-server.local` works even when the address changes.
 
-**Settings later: in the browser, no terminal.** From any phone or computer on the venue's Wi-Fi open `lokal-server.local` → **⚙️ Settings** (or straight `lokal-server.local/podesavanja`) → the organiser's PIN. There you find the venue's name and **language**, the number of boards, the PIN, and new versions. **Save**: the server restarts by itself, at once if nothing is running, else as soon as the tournament ends.
+**Settings later: in the browser, no terminal.** From any phone or computer on the venue's Wi-Fi open `lokal-server.local` → **⚙️ Settings** (or straight `lokal-server.local/podesavanja`) → the organiser's PIN. There you find the venue's name, **access code** and **language**, the number of boards, the PIN, and new versions. **Save**: the server restarts by itself, at once if nothing is running, else as soon as the tournament ends.
 
-**Lokal on the internet (live, phones find the server by themselves):** after installing, the server asks Lokal's owner for access by itself, under the venue's name. Once the owner approves it, a tournament on the server is live for everyone (a link and a QR code on the TV), and `turnirdarts.rs` on a phone at the venue offers "Open on the server" by itself. Nothing to type. If the venue doesn't want this: `CLOUD=ne` in `/etc/lokal/lokal.env`.
+**Lokal on the internet (live, phones find the server by themselves):** the server works only with an access code, the one from the installation. Another code is entered in **⚙️ Settings**; with the field empty, the server asks Lokal's owner for access by itself. Without a valid code no tournament can be made (one being played goes on to its end). The code lasts a month, then Lokal's owner extends it; the server's start page says when the end is near. For every new tournament the server needs the internet, because the code is checked then; one being played goes on without it. With the code, a tournament on the server is live for everyone (a link and a QR code on the TV), and `turnirdarts.rs` on a phone at the venue offers "Open on the server" by itself. If the venue doesn't want its tournaments on the internet: `CLOUD=ne` in `/etc/lokal/lokal.env` (the code is checked all the same).
 
 (By hand, in the terminal, still works: `sudo nano /etc/lokal/lokal.env`, then `sudo systemctl restart lokal-server`. What was saved in the browser counts over that file.)
 
@@ -123,7 +124,7 @@ Board numbers must be the same everywhere: in the add-on, on the TV and in the t
 
 **What the TV shows:**
 - **While there is no tournament:** the QR code "Organiser: scan the code with your phone" and the boards.
-- **During a tournament:** each board (FREE / COME TO THE BOARD / PLAYING / CONFIRM THE FINISH / INTERRUPTED), points and darts live, groups or bracket, who is next ("Next up") and the latest results.
+- **During a tournament:** (more than 4 boards stand in two rows; with fewer matches left than boards only those in play stay) each board (FREE / COME TO THE BOARD / PLAYING / CONFIRM THE FINISH / INTERRUPTED), points and darts live, groups or bracket, who is next ("Next up") and the latest results.
 - **The end:** the podium, until the organiser makes a new tournament or takes it off the TV.
 
 **Calls:** when a match gets a board, the TV chimes and says e.g. "Stefan versus Nikola, to board two." It speaks with the TV's own voice, in the venue's language. The voice is changed in the TV's settings: *Settings → Device Preferences → Accessibility → Text-to-speech output* (a little different on some TVs). There you find the engine (e.g. Google), the **speech rate**, the **pitch**, and the download of a voice for the language. Without a voice for the venue's language the TV doesn't call out loud.
@@ -180,7 +181,7 @@ In the organiser's app, the **New tournament** screen. At the top is only what c
    - **New players:** type them in the box, one name per line. Each gets a tick below: ticked, it's remembered among the regulars; unticked, it plays only this tournament.
    - **Pairs:** two choices.
      - **The app draws the pairs:** choose and type the players, the app pairs them at random. **Seeds:** tap the strongest; seeds don't play together, each gets a partner who isn't one (with more seeds than pairs, the extra ones play together).
-     - **I make the pairs:** two in a row make a pair: tap two regulars, or type names one under another (first and second are a pair, third and fourth…); `Ana & Boki` on one line works too. The **Pairs** list shows right below, and whoever is left without a partner is in red.
+     - **I make the pairs:** one line is one pair, written any way you like (`Ana - Boki`, `Ana and Boki`, `Ana & Boki`), so a whole list of pairs can be pasted at once. Regulars: tap two and they are a pair; the **Pairs** list shows them below, and whoever is left without a partner is in red.
      A pair plays as one player, with shared points.
 3. **Format:** tap one of three. Its settings are right under it:
    | Format | Settings |
@@ -228,6 +229,7 @@ There is only one tournament at a time. While one is running a new one can't be 
 |---|---|
 | Autodarts or the add-on doesn't work | tap the match → enter the legs → **Save** |
 | A player isn't there | the TV says each call only once; if they aren't there, tap the called match → **Postpone** (it goes to the end of the line) |
+| The players are at the board and there is no Autodarts | on the board's card **The match has started**: the TV and the phones say **PLAYING** instead of the call; tapped by mistake, **Not started yet** takes it back. Not required, the result goes in without it too |
 | A board broke down or is taken | on the board's card **Pause the board**: its match goes back to the front of the line, and the board gets nothing until you tap **Switch the board on** (the TV says PAUSED) |
 | A match should go to another board | tap the match → **Move to board** and the number of a free board |
 | A player or pair leaves | tap any of their matches → **Leaves the tournament** → the name → **Yes, leaves**: every match they still have goes to the opponents (the most legs for them, 0 for whoever left). It can't be undone. |
@@ -258,14 +260,14 @@ The Firefox add-on isn't needed then.
 The whole tournament on one phone, tablet or laptop: no server, TV, Autodarts or internet. You enter the results.
 
 ### The first time
-1. Sign in, only the first time and with the internet, in one of three ways:
+1. Sign in, with the internet, in one of three ways:
    - **The link you got** (with the code in it): open it on that device and you're in without typing.
    - **An access code**: open **turnirdarts.rs** → **Web only**, enter the code (e.g. `ABCD-EFGH-JKMN`; lower case and spaces don't matter) → **Sign in**.
    - **No code**: on the same screen **No code: ask for access** → enter your name, club or venue → **Ask for access**. Once the owner approves, you're in by yourself (the page may even be closed; it will wait for you).
 
-   **One access works on one device** (and that browser). On another device the same code says "This code is already used on another device".
+   **One access works on one device** (and that browser). On another device the same code says "This code is already used on another device". An access lasts a month; then Lokal's owner extends it, or you ask for it again.
 2. The tournament form opens at once. You set the **number of boards** in it: **More settings** → **Boards for the tournament** (− / +, 1–12).
-3. Add it to the home screen / install it (as in chapter 6). After that it opens **offline** too. The address is `turnirdarts.rs` (at a venue with a Lokal server, that page offers the server too).
+3. Add it to the home screen / install it (as in chapter 6). **The internet is needed** to open the app and for every new tournament (the access is checked then); after that the tournament goes on offline. If you close the page in the middle of a tournament, it opens offline too. The address is `turnirdarts.rs` (at a venue with a Lokal server, that page offers the server too).
 
 ### The tournament
 As in chapters 7 and 8, without the Autodarts section: make the tournament, start it, the app calls matches to the boards, and after each match you tap it and enter the legs. Groups, table, bracket, Postpone and corrections work the same.
@@ -294,7 +296,7 @@ The tournament goes online after every change, whenever the device has the inter
 - **Clearing the browser's data** (history, "cookies and site data") deletes the tournament too. Don't do it in the middle of a tournament.
 - Closing the page or the phone doesn't matter: the tournament is there when it opens again.
 - A new laptop or phone, another browser, or cleared browser data: ask for your code to be freed, then enter it on the new device.
-- If you're told the code is no longer valid, ask for a new access code.
+- If you're told the access has ended or was revoked, ask for access again, or ask Lokal's owner to extend it.
 
 ---
 
@@ -374,7 +376,7 @@ sudo systemctl start lokal-update
 - The browser's data was cleared, or another browser was opened. The code then shows as "on another device": ask for it to be freed, and enter it again. A tournament from another browser doesn't carry over.
 
 **"The first sign-in needs the internet"**
-- The code is checked over the internet the first time. After that the web app works without it.
+- The code is checked over the internet, when the app opens and for every new tournament. One being played goes on without it.
 
 **Deleting the tournament on the server completely:**
 ```bash
