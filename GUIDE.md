@@ -183,6 +183,7 @@ In the organiser's app, the **New tournament** screen. At the top is only what c
      - **The app draws the pairs:** choose and type the players, the app pairs them at random. **Seeds:** tap the strongest; seeds don't play together, each gets a partner who isn't one (with more seeds than pairs, the extra ones play together).
      - **I make the pairs:** each pair has its own row with two places, **player & partner**. Tap two regulars and they are a pair (their buttons show the pair's number), or type a name: regulars are offered as you type, and Enter goes on to the next place. Regulars and new players mix freely. Whoever has no partner is yellow. **✕** removes the pair. A whole list of pairs can be pasted into the first place, one pair per line, written any way you like (`Ana - Boki`, `Ana and Boki`, `Ana & Boki`).
      A pair plays as one player, with shared points.
+   - **Seeds** (optional): in **Singles** tap the strongest players; when you make the pairs, tap **☆** by the strongest pairs. In groups each seed goes to a group of its own (more seeds than groups: spread evenly), in a knockout seeds meet as late as possible, and everyone else is drawn at random. The number by ★ is the order: tap the strongest first. With one group seeds change nothing. When the app draws the pairs, seeds only don't play together in a pair.
 3. **Format:** tap one of three. Its settings are right under it:
    | Format | Settings |
    |---|---|
