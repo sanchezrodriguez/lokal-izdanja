@@ -80,7 +80,7 @@ From now on the server starts by itself when the computer is switched on, and up
 
 (By hand, in the terminal, still works: `sudo nano /etc/lokal/lokal.env`, then `sudo systemctl restart lokal-server`. What was saved in the browser counts over that file.)
 
-**Regular players:** the names the app offers when making a tournament. The list fills itself (every new player with a tick is remembered); the first list is in `/etc/lokal/players.txt`.
+**Regular players:** the names the app offers when making a tournament. The list fills itself (new players are remembered while *Remember the new players* is on); the first list is in `/etc/lokal/players.txt`.
 
 ---
 
@@ -177,11 +177,11 @@ In the organiser's app, the **New tournament** screen. At the top is only what c
 1. **Tournament name**, e.g. "Friday 501".
 2. **Players**
    - **Singles** or **Pairs**.
-   - **Regular players:** tap who plays tonight (*Show all* for the whole list; *Edit* → a tap takes a name off the list).
-   - **New players:** type them in the box, one name per line. Each gets a tick below: ticked, it's remembered among the regulars; unticked, it plays only this tournament.
+   - **One list for everyone:** tap the regulars, type the new ones, and they are all on the same list, one name per line. A second tap takes a player off (*Show all* for all the regulars; *Edit* → a tap takes a name off the regulars).
+   - **Remember the new players:** on, next time you only tap them; off, they play only this tournament.
    - **Pairs:** two choices.
      - **The app draws the pairs:** choose and type the players, the app pairs them at random. **Seeds:** tap the strongest; seeds don't play together, each gets a partner who isn't one (with more seeds than pairs, the extra ones play together).
-     - **I make the pairs:** one line is one pair, written any way you like (`Ana - Boki`, `Ana and Boki`, `Ana & Boki`), so a whole list of pairs can be pasted at once. Regulars: tap two and they are a pair; the **Pairs** list shows them below, and whoever is left without a partner is in red.
+     - **I make the pairs:** each pair has its own row with two places, **player & partner**. Tap two regulars and they are a pair (their buttons show the pair's number), or type a name: regulars are offered as you type, and Enter goes on to the next place. Regulars and new players mix freely. Whoever has no partner is yellow. **✕** removes the pair. A whole list of pairs can be pasted into the first place, one pair per line, written any way you like (`Ana - Boki`, `Ana and Boki`, `Ana & Boki`).
      A pair plays as one player, with shared points.
 3. **Format:** tap one of three. Its settings are right under it:
    | Format | Settings |
