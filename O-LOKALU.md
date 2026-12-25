@@ -43,9 +43,9 @@ Sve na jednoj adresi: **turnirdarts.rs** (turnir, instalacija, uputstva). U loka
 |---|---|---|
 | **Pun lokal** | mali Linux računar kao server, Autodarts table sa računarom kod svake, Android TV | stižu sami |
 | **Lokal bez Autodartsa** | server i Android TV | organizator ih upisuje dodirom |
-| **Samo telefon** | ništa: sajt sa pristupnim kodom, radi i bez interneta | organizator ih upisuje |
+| **Samo telefon** | ništa: sajt sa pristupnim kodom; internet treba za otvaranje i nov turnir, započet ide i bez njega | organizator ih upisuje |
 
-Prijava na sajt je jednom po uređaju: link koji ste dobili (bez kucanja), pristupni kod, ili zahtev za pristup koji se odobri jednim dodirom.
+Prijava na sajt je po uređaju i važi mesec dana, pa se produži: link koji ste dobili (bez kucanja), pristupni kod, ili zahtev za pristup koji se odobri jednim dodirom.
 
 „Samo telefon“ je za turnir bilo gde: u gostima, kod kuće, na događaju. Ceo turnir je na jednom uređaju, bez servera i TV-a, a raspored i pozivi na table rade isto.
 
