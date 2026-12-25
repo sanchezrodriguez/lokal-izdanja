@@ -46,7 +46,7 @@ Sve ide preko Wi-Fi-ja / mreže lokala. Internet treba samo Autodartsu (mini PC-
 |---|---|---|---|
 | **A. Pun lokal** | server, dodatak na mini PC-jevima, TV (preporučeno) | stižu sami iz Autodartsa | QR kod sa TV-a ili `lokal-server.local` |
 | **B. Lokal bez Autodartsa** | server, TV (preporučeno) | organizator upisuje | isto kao A |
-| **C. Samo jedan uređaj** | ništa, ni internet posle prvog otvaranja | organizator upisuje | `turnirdarts.rs` → **Samo web** (prvi put: link sa kodom, kod ili zahtev za pristup) |
+| **C. Samo jedan uređaj** | internet za otvaranje i za svaki nov turnir | organizator upisuje | `turnirdarts.rs` → **Samo web** (prvi put: link sa kodom, kod ili zahtev za pristup) |
 
 A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira („Lokal sam otvara lobi“). C je za turnir bilo gde (drugi lokal, kuća, turnir u gostima): ceo turnir je na jednom telefonu, tabletu ili laptopu, bez TV-a.
 
@@ -62,6 +62,7 @@ A i B su isti sistem: razlika je samo jedan prekidač pri pravljenju turnira (�
    ```
 2. Upiši lozinku računara (dok kucaš ne vidi se ništa, to je normalno).
 3. Instalacija pita:
+   - **Pristupni kod**: dobijaš ga od vlasnika Lokala. Bez njega se ništa ne instalira. Jedan kod važi za jedan računar.
    - **Jezik / Language** (`sr` ili `en`): jezik TV-a, prozivki i stranica servera. Ponudi jezik računara.
    - **Koliko tabli ima lokal?** npr. `3`
    - **PIN organizatora** (samo brojevi). Njime se ulazi u aplikaciju organizatora. Zapamti ga.
@@ -73,9 +74,9 @@ Server se od sada sam pokreće kad se računar upali i sam se ažurira (poglavlj
 
 **Preporuka za ruter:** ako možeš, u ruteru rezerviši IP adresu za server (DHCP reservation). Nije obavezno, jer `lokal-server.local` radi i kad se adresa promeni.
 
-**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, **jezik** (srpski ili engleski: TV, prozivke i stranice servera), broj tabli, PIN, NS Dart Liga (uključena ili ne) i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
+**Podešavanja kasnije: u browseru, bez terminala.** Sa bilo kog telefona ili računara na Wi-Fi-ju lokala otvori `lokal-server.local` → **⚙️ Podešavanja** (ili direktno `lokal-server.local/podesavanja`) → PIN organizatora. Tu su naziv lokala, **pristupni kod**, **jezik** (srpski ili engleski: TV, prozivke i stranice servera), broj tabli, PIN, NS Dart Liga (uključena ili ne) i nove verzije. **Sačuvaj**: server se sam restartuje, odmah ako ništa ne traje, inače čim se završi turnir ili ligaški meč.
 
-**Lokal na internetu (uživo, telefoni sami nađu server):** posle instalacije server sam zatraži pristup od vlasnika Lokala, pod nazivom lokala. Kad ga vlasnik odobri, turnir sa servera je uživo za sve (link i QR kod na TV-u), ligaški meč ide na stranicu Uživo, a `turnirdarts.rs` na telefonu u lokalu sam ponudi „Otvori na serveru“. Ništa se ne kuca. Ako lokal to ne želi: `CLOUD=ne` u `/etc/lokal/lokal.env`.
+**Lokal na internetu (uživo, telefoni sami nađu server):** server radi samo sa pristupnim kodom, onim iz instalacije. Drugi kod se upisuje u **⚙️ Podešavanja**; ako je polje prazno, server sam zatraži pristup od vlasnika Lokala. Bez važećeg koda ne može da se napravi turnir ni ligaški meč (ono što je u toku se završi). Kod važi mesec dana, pa ga vlasnik Lokala produži; server na početnoj stranici javi kad je kraj blizu. Za svaki nov turnir ili meč serveru treba internet, jer se kod tada proverava; započet turnir ide i bez njega. Sa kodom je turnir sa servera je uživo za sve (link i QR kod na TV-u), ligaški meč ide na stranicu Uživo, a `turnirdarts.rs` na telefonu u lokalu sam ponudi „Otvori na serveru“. Ako lokal ne želi da se turniri vide na internetu: `CLOUD=ne` u `/etc/lokal/lokal.env` (kod se i tada proverava).
 
 (Ručno, u terminalu, i dalje može: `sudo nano /etc/lokal/lokal.env`, pa `sudo systemctl restart lokal-server`. Ono što je sačuvano u browseru važi preko tog fajla.)
 
@@ -123,7 +124,7 @@ Brojevi tabli moraju svuda biti isti: u dodatku, na TV-u i u turniru. Dodatak se
 
 **Šta TV prikazuje:**
 - **Dok nema turnira:** QR kod „Organizator: skeniraj kod telefonom“ i table.
-- **Tokom turnira:** svaku tablu (SLOBODNA / DOĐITE NA TABLU / U IGRI / POTVRDITE KRAJ / PREKINUT), poene i strelice uživo, grupe ili kostur, red („Na redu“) i poslednje rezultate.
+- **Tokom turnira:** (više od 4 table stoji u dva reda; kad ostane manje mečeva nego tabli, ostaju samo table na kojima se igra) svaku tablu (SLOBODNA / DOĐITE NA TABLU / U IGRI / POTVRDITE KRAJ / PREKINUT), poene i strelice uživo, grupe ili kostur, red („Na redu“) i poslednje rezultate.
 - **Kraj:** podijum, dok organizator ne napravi novi turnir ili sklone turnir sa TV-a.
 
 **Najave:** kad meč dobije tablu, TV zazvoni i kaže npr. „Stefan i Nikola, na tablu dva.“ Govori glasom samog TV-a, na jeziku lokala. Glas se menja u podešavanjima TV-a: *Podešavanja → Podešavanja uređaja → Pristupačnost → Pretvaranje teksta u govor* (na nekim TV-ima malo drugačije). Tu su mehanizam (npr. Google), **brzina govora**, **visina glasa** i preuzimanje glasa za jezik (npr. srpski ili hrvatski). Lokal sam bira srpski, a ako ga TV nema, hrvatski ili bosanski; bez njih TV ne proziva glasom.
@@ -181,7 +182,7 @@ U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja
    - **Novi igrači:** upiši u polje, jedno ime u redu. Ispod svaki ima kvačicu: štikliran se pamti među stalnima, bez kvačice igra samo ovaj turnir.
    - **Parovi:** dva izbora.
      - **Parove izvlači aplikacija:** izaberi i upiši igrače, aplikacija ih spaja nasumično. **Nosioci:** dodirni najjače; nosioci ne igraju zajedno, svaki dobija partnera koji nije nosilac (ako je nosilaca više nego parova, višak igra zajedno).
-     - **Parove pravim sam:** po dva redom čine par: dodirni dva stalna igrača, ili upiši imena jedno ispod drugog (prvi i drugi su par, treći i četvrti…); može i `Ana & Boki` u jednom redu. Ispod se odmah vidi spisak **Parovi**, a ko je ostao bez partnera piše crveno.
+     - **Parove pravim sam:** jedan red je jedan par, napisan kako hoćeš (`Ana - Boki`, `Ana i Boki`, `Ana & Boki`), pa ceo spisak parova može odjednom da se nalepi. Stalni igrači: dodirni dva, i oni su par; ispod se vidi spisak **Parovi**, a ko je ostao bez partnera piše crveno.
      Par igra kao jedan igrač, sa zajedničkim poenima.
 3. **Format:** dodir na jedan od tri. Njegova podešavanja su odmah ispod:
    | Format | Podešavanja |
@@ -229,6 +230,7 @@ Istovremeno postoji samo jedan turnir. Dok je turnir u toku, nov se ne može nap
 |---|---|
 | Autodarts ili dodatak ne radi | tapni meč → upiši legove → **Sačuvaj** |
 | Igrača nema | TV svaki poziv kaže samo jednom; ako igrača nema, tapni pozvan meč → **Odloži** (ide na kraj reda) |
+| Igrači su stigli na tablu, a nema Autodartsa | na kartici table **Meč je počeo**: TV i telefoni pišu **U IGRI** umesto poziva; greškom dodirnuto vraća **Još nisu počeli**. Nije obavezno, rezultat se upisuje i bez toga |
 | Tabla se pokvarila ili je zauzeta | na kartici table **Pauziraj tablu**: njen meč se vraća na početak reda, a tabla ne dobija ništa dok ne tapneš **Uključi tablu** (TV piše PAUZA) |
 | Meč treba na drugu tablu | tapni meč → **Premesti na tablu** i broj slobodne table |
 | Igrač ili par odustaje | tapni bilo koji njegov meč → **Odustaje od turnira** → ime → **Da, odustaje**: svi mečevi koje još ima idu protivnicima (najviše legova za njih, 0 za onog ko je otišao). Ne može da se vrati. |
@@ -259,14 +261,14 @@ Firefox dodatak tada nije potreban.
 Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodartsa i interneta. Rezultate upisuješ ti.
 
 ### Prvi put
-1. Prijava, samo prvi put i sa internetom, na jedan od tri načina:
+1. Prijava, sa internetom, na jedan od tri načina:
    - **Link koji si dobio** (sa kodom u sebi): otvori ga na tom uređaju i ulaziš bez kucanja.
    - **Pristupni kod**: otvori **turnirdarts.rs** → **Samo web**, upiši kod (npr. `ABCD-EFGH-JKMN`; mala slova i razmaci ne smetaju) → **Uđi**.
    - **Bez koda**: na istom ekranu **Nemam kod: zatraži pristup** → upiši ime, klub ili lokal → **Zatraži pristup**. Kad vlasnik odobri, ulaziš sam (stranica može i da se zatvori, sačekaće te).
 
-   **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“.
+   **Jedan pristup važi na jednom uređaju** (i tom browseru), i za turnir i za NS Dart Ligu. Na drugom uređaju isti kod javlja „Ovaj kod je već iskorišćen na drugom uređaju“. Pristup važi mesec dana, pa ga vlasnik Lokala produži ili ga zatražiš ponovo.
 2. Odmah se otvara forma za turnir. **Broj tabli** podešavaš u njoj: **Više podešavanja** → **Table za turnir** (− / +, 1–12).
-3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). Posle toga se otvara i **bez interneta**. Adresa je `turnirdarts.rs` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
+3. Dodaj na početni ekran / instaliraj (kao u poglavlju 6). **Internet treba** kad otvaraš aplikaciju i za svaki nov turnir (tada se proverava pristup); posle toga turnir ide i bez interneta. Zatvoriš li stranicu usred turnira, otvara se i bez interneta. Adresa je `turnirdarts.rs` (ako si u lokalu sa Lokal serverom, ta stranica ponudi i njega).
 
 ### Turnir
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
@@ -295,7 +297,7 @@ TV na HDMI kablu laptopa (proširen ekran), bez TV aplikacije i bez servera: isp
 - **Brisanje podataka browsera** (istorija, „kolačići i podaci sajtova“) briše i turnir. Ne radi to usred turnira.
 - Zatvaranje stranice ili telefona ne smeta: turnir je tu kad se ponovo otvori.
 - Novi laptop ili telefon, drugi browser, ili obrisani podaci browsera: traži da ti se kod oslobodi, pa ga upiši na novom uređaju.
-- Ako dobiješ poruku da kod više ne važi, traži nov pristupni kod.
+- Ako dobiješ poruku da je pristup istekao ili ukinut, zatraži pristup ponovo ili se javi vlasniku Lokala da ga produži.
 
 ---
 
@@ -375,7 +377,7 @@ sudo systemctl start lokal-update
 - Obrisani su podaci browsera, ili je otvoren drugi browser. Kod se tada vidi kao „na drugom uređaju“: traži da ti se oslobodi, pa ga upiši ponovo. Turnir iz drugog browsera se ne prenosi.
 
 **„Za prvu prijavu treba internet“**
-- Kod se prvi put proverava preko interneta. Posle toga web radi i bez njega.
+- Kod se proverava preko interneta, pri otvaranju i za svaki nov turnir. Započet turnir ide i bez njega.
 
 **Potpuno brisanje turnira na serveru:**
 ```bash
