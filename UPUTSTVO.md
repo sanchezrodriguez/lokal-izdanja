@@ -184,6 +184,7 @@ U aplikaciji organizatora, ekran **Novi turnir**. Gore je samo ono što se menja
      - **Parove izvlači aplikacija:** izaberi i upiši igrače, aplikacija ih spaja nasumično. **Nosioci:** dodirni najjače; nosioci ne igraju zajedno, svaki dobija partnera koji nije nosilac (ako je nosilaca više nego parova, višak igra zajedno).
      - **Parove pravim sam:** svaki par ima svoj red sa dva mesta, **igrač & partner**. Dodirni dva stalna igrača i oni su par (na dugmetu piše broj para), ili upiši ime: dok kucaš, nude se stalni igrači, a Enter prelazi na sledeće mesto. Stalni i novi mogu zajedno. Ko nema partnera, žut je. **✕** briše par. Ceo spisak parova možeš da nalepiš u prvo polje, jedan par u redu, napisan kako hoćeš (`Ana - Boki`, `Ana i Boki`, `Ana & Boki`).
      Par igra kao jedan igrač, sa zajedničkim poenima.
+   - **Nosioci** (ne moraju): **Pojedinačno** dodirni najjače igrače, a kad parove praviš sam, dodirni **☆** pored najjačih parova. U grupama svaki nosilac ide u svoju grupu (više nosilaca nego grupa: ravnomerno po grupama), u eliminaciji se nosioci sastaju što kasnije, a svi ostali se izvlače nasumično. Broj uz ★ je redosled: prvo dodirni najjačeg. Sa jednom grupom nosioci ništa ne menjaju. Kad parove izvlači aplikacija, nosioci samo ne igraju zajedno u paru.
 3. **Format:** dodir na jedan od tri. Njegova podešavanja su odmah ispod:
    | Format | Podešavanja |
    |---|---|
