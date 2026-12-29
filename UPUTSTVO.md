@@ -124,7 +124,8 @@ Brojevi tabli moraju svuda biti isti: u dodatku, na TV-u i u turniru. Dodatak se
 
 **Šta TV prikazuje:**
 - **Dok nema turnira:** QR kod „Organizator: skeniraj kod telefonom“ i table.
-- **Tokom turnira:** (više od 4 table stoji u dva reda; kad ostane manje mečeva nego tabli, ostaju samo table na kojima se igra) svaku tablu (SLOBODNA / DOĐITE NA TABLU / U IGRI / POTVRDITE KRAJ / PREKINUT), poene i strelice uživo, grupe ili kostur, red („Na redu“) i poslednje rezultate.
+- **Tokom turnira:** (više od 4 table stoji u dva reda; kad ostane manje mečeva nego tabli, ostaju samo table na kojima se igra) svaku tablu (SLOBODNA / DOĐITE NA TABLU / U IGRI / POTVRDITE KRAJ / PREKINUT), poene i strelice uživo, grupe, red („Na redu“) i poslednje rezultate.
+- **Kad krene eliminacija:** samo kostur, preko celog ekrana i bez skrolovanja. Meč koji je na tabli je uokviren i nosi broj table, a u jednom tankom redu iznad su samo table na kojima se igra, sa poenima i strelicama uživo. Kad bi imena postala sitna, završena kola se sklanjaju; prvo kolo velikog turnira (npr. 27 parova) ispisuje se kao lista.
 - **Kraj:** podijum, dok organizator ne napravi novi turnir ili sklone turnir sa TV-a.
 
 **Najave:** kad meč dobije tablu, TV zazvoni i kaže npr. „Stefan i Nikola, na tablu dva.“ Govori glasom samog TV-a, na jeziku lokala. Glas se menja u podešavanjima TV-a: *Podešavanja → Podešavanja uređaja → Pristupačnost → Pretvaranje teksta u govor* (na nekim TV-ima malo drugačije). Tu su mehanizam (npr. Google), **brzina govora**, **visina glasa** i preuzimanje glasa za jezik (npr. srpski ili hrvatski). Lokal sam bira srpski, a ako ga TV nema, hrvatski ili bosanski; bez njih TV ne proziva glasom.
@@ -275,7 +276,7 @@ Ceo turnir na jednom telefonu, tabletu ili laptopu: bez servera, TV-a, Autodarts
 Isto kao u poglavljima 7 i 8, bez Autodarts sekcije: napraviš turnir, pokreneš ga, aplikacija poziva mečeve na table, a ti posle svakog meča tapneš meč i upišeš legove. Grupe, tabela, kostur, Odloži i ispravke rade isto.
 
 ### Uživo za igrače i publiku
-Ispod naslova turnira je kartica **📡 Uživo za igrače i publiku** sa linkom (npr. `turnirdarts.rs/g/krj2zpxh`). Dodirni **Pošalji link** (Viber, WhatsApp…) ili **QR kod** pa neka ga skeniraju. Ko otvori link vidi isto što i TV u lokalu: table, grupe ili kostur, ko je na redu i poslednje rezultate, i osvežava se samo. Ne treba im prijava. Otvoren na TV-u sa browserom, to je TV ekran lokala i bez servera.
+Ispod naslova turnira je kartica **📡 Uživo za igrače i publiku** sa linkom (npr. `turnirdarts.rs/g/krj2zpxh`). Dodirni **Pošalji link** (Viber, WhatsApp…) ili **QR kod** pa neka ga skeniraju. Ko otvori link vidi isto što i TV u lokalu: dok traju grupe table, tabele, ko je na redu i poslednje rezultate, a u eliminaciji kostur i table na kojima se igra, i osvežava se samo. Ne treba im prijava. Otvoren na TV-u sa browserom, to je TV ekran lokala i bez servera.
 
 Kad se turnir završi, ostaje u **arhivi** na `turnirdarts.rs/arhiva`: plasman, grupe, kostur i svi mečevi, rang lista sezone lokala (bodovi: 1. mesto 10, 2. mesto 7, 3–4. mesto 5, 5–8. mesto 3, ostali 1) i statistika svakog igrača. TV između turnira i posle rezultata na smenu pokazuje rang listu sezone. Ime igrača upisuj uvek isto: „Cobe“ i „Čobe“ su za arhivu dva igrača.
 
@@ -291,7 +292,7 @@ Svaki uređaj sa pristupnim kodom je ujedno i lokal: gore desno je **🏠 Lokal*
 Broj tabli lokala važi za sve njegove uređaje: forma turnira ih uzima sama. Više telefona lokala: TV prikazuje turnir telefona koji ga je napravio. Drugi telefon ga ne skida samim otvaranjem aplikacije; tek njegov novi turnir ide na TV. Bez interneta turnir se vodi dalje, a TV i link uživo stignu čim se internet vrati.
 
 ### TV prozor sa laptopa
-TV na HDMI kablu laptopa (proširen ekran), bez TV aplikacije i bez servera: ispod kartice uživo je **📺 TV prozor**. Dodirni **Otvori TV prozor**, prevuci novi prozor na TV i klikni u njega: ide na ceo ekran, prikazuje table, tabelu ili kostur i „Na redu“ kao TV u lokalu, i izgovara prozivke (zvono, pa „Ana i Ema, na tablu dva.“) glasom računara. Ekran se ne gasi dok je prozor otvoren. Prati svaku promenu iz prozora organizatora odmah, i bez interneta. Za srpski glas: u Windows podešavanjima (Vreme i jezik → Govor) dodaj srpski ili hrvatski glas; bez njega čita podrazumevani glas.
+TV na HDMI kablu laptopa (proširen ekran), bez TV aplikacije i bez servera: ispod kartice uživo je **📺 TV prozor**. Dodirni **Otvori TV prozor**, prevuci novi prozor na TV i klikni u njega: ide na ceo ekran, prikazuje isto što i TV u lokalu, i izgovara prozivke (zvono, pa „Ana i Ema, na tablu dva.“) glasom računara. Ekran se ne gasi dok je prozor otvoren. Prati svaku promenu iz prozora organizatora odmah, i bez interneta. Za srpski glas: u Windows podešavanjima (Vreme i jezik → Govor) dodaj srpski ili hrvatski glas; bez njega čita podrazumevani glas.
 
 ### Važno
 - Turnir i stalni igrači su **samo na tom uređaju i u tom browseru**. Drugi browser ili drugi telefon ne vidi taj turnir.
